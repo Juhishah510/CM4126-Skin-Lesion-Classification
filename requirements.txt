@@ -1,0 +1,14 @@
+# Requirements for CM4126 Skin Lesion Classification notebook
+# Generated automatically to match the environment used in this project
+torch==2.15.0
+torchvision==0.29.2
+albumentations==2.0.8
+scikit-learn==1.9.1
+pandas==3.1.1
+matplotlib==3.11.2
+seaborn==0.13.2
+tqdm==4.70.1
+opencv-python==5.0.0.93
+grad-cam==1.5.7
+# The following are often required implicitly
+numpy==2.5.4

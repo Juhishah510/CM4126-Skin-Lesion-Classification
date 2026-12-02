@@ -1,0 +1,1504 @@
+lesion_id,image_id,dx,dx_type,age,sex,localization,filename
+HAM_0000627,ISIC_0034019,nv,consensus,,unknown,unknown,ISIC_0034019.jpg
+HAM_0001761,ISIC_0026732,nv,follow_up,30.0,male,abdomen,ISIC_0026732.jpg
+HAM_0002726,ISIC_0025473,nv,consensus,5.0,male,foot,ISIC_0025473.jpg
+HAM_0003424,ISIC_0033552,nv,histo,45.0,male,back,ISIC_0033552.jpg
+HAM_0004081,ISIC_0031957,mel,histo,70.0,female,lower extremity,ISIC_0031957.jpg
+HAM_0004048,ISIC_0025203,nv,follow_up,55.0,male,abdomen,ISIC_0025203.jpg
+HAM_0002280,ISIC_0027275,bkl,consensus,50.0,male,abdomen,ISIC_0027275.jpg
+HAM_0001732,ISIC_0024502,nv,follow_up,45.0,male,lower extremity,ISIC_0024502.jpg
+HAM_0000674,ISIC_0028983,nv,histo,35.0,female,back,ISIC_0028983.jpg
+HAM_0000976,ISIC_0030833,nv,histo,40.0,male,chest,ISIC_0030833.jpg
+HAM_0000777,ISIC_0028364,nv,histo,50.0,female,back,ISIC_0028364.jpg
+HAM_0005309,ISIC_0027744,bcc,histo,50.0,male,upper extremity,ISIC_0027744.jpg
+HAM_0006506,ISIC_0028408,nv,histo,55.0,male,back,ISIC_0028408.jpg
+HAM_0001417,ISIC_0032382,bkl,histo,55.0,male,face,ISIC_0032382.jpg
+HAM_0002156,ISIC_0024802,nv,follow_up,65.0,male,trunk,ISIC_0024802.jpg
+HAM_0001841,ISIC_0025771,df,consensus,35.0,female,lower extremity,ISIC_0025771.jpg
+HAM_0004271,ISIC_0025474,nv,follow_up,55.0,female,trunk,ISIC_0025474.jpg
+HAM_0007621,ISIC_0024626,bkl,histo,70.0,male,back,ISIC_0024626.jpg
+HAM_0006426,ISIC_0032922,mel,histo,80.0,female,upper extremity,ISIC_0032922.jpg
+HAM_0000709,ISIC_0034006,mel,histo,45.0,female,lower extremity,ISIC_0034006.jpg
+HAM_0001506,ISIC_0033051,mel,histo,25.0,female,lower extremity,ISIC_0033051.jpg
+HAM_0006347,ISIC_0025702,nv,histo,80.0,female,lower extremity,ISIC_0025702.jpg
+HAM_0007031,ISIC_0025616,mel,histo,70.0,female,upper extremity,ISIC_0025616.jpg
+HAM_0005411,ISIC_0026300,nv,follow_up,65.0,female,abdomen,ISIC_0026300.jpg
+HAM_0003677,ISIC_0032364,nv,histo,55.0,male,upper extremity,ISIC_0032364.jpg
+HAM_0001647,ISIC_0033730,mel,histo,70.0,female,back,ISIC_0033730.jpg
+HAM_0004966,ISIC_0029508,nv,follow_up,65.0,male,trunk,ISIC_0029508.jpg
+HAM_0000020,ISIC_0031922,akiec,histo,60.0,female,face,ISIC_0031922.jpg
+HAM_0000157,ISIC_0032392,nv,follow_up,65.0,male,abdomen,ISIC_0032392.jpg
+HAM_0003894,ISIC_0025560,nv,follow_up,35.0,female,trunk,ISIC_0025560.jpg
+HAM_0000971,ISIC_0027671,nv,histo,25.0,female,unknown,ISIC_0027671.jpg
+HAM_0005819,ISIC_0025111,nv,follow_up,45.0,male,trunk,ISIC_0025111.jpg
+HAM_0000271,ISIC_0026408,nv,follow_up,40.0,female,trunk,ISIC_0026408.jpg
+HAM_0001986,ISIC_0025512,mel,histo,50.0,male,upper extremity,ISIC_0025512.jpg
+HAM_0005716,ISIC_0031841,nv,follow_up,50.0,male,back,ISIC_0031841.jpg
+HAM_0007117,ISIC_0034085,mel,histo,35.0,male,back,ISIC_0034085.jpg
+HAM_0003378,ISIC_0027674,nv,follow_up,50.0,male,abdomen,ISIC_0027674.jpg
+HAM_0006513,ISIC_0030783,bkl,histo,70.0,female,lower extremity,ISIC_0030783.jpg
+HAM_0001803,ISIC_0026330,nv,histo,70.0,male,back,ISIC_0026330.jpg
+HAM_0004894,ISIC_0030643,nv,follow_up,50.0,male,trunk,ISIC_0030643.jpg
+HAM_0007244,ISIC_0030669,nv,follow_up,40.0,male,abdomen,ISIC_0030669.jpg
+HAM_0000406,ISIC_0030890,nv,consensus,20.0,female,back,ISIC_0030890.jpg
+HAM_0003534,ISIC_0031746,mel,histo,85.0,male,chest,ISIC_0031746.jpg
+HAM_0002777,ISIC_0030228,nv,follow_up,50.0,female,abdomen,ISIC_0030228.jpg
+HAM_0000714,ISIC_0027857,nv,follow_up,55.0,female,back,ISIC_0027857.jpg
+HAM_0004362,ISIC_0031873,nv,follow_up,45.0,female,lower extremity,ISIC_0031873.jpg
+HAM_0001602,ISIC_0032458,nv,follow_up,55.0,male,trunk,ISIC_0032458.jpg
+HAM_0004311,ISIC_0029037,nv,follow_up,35.0,female,trunk,ISIC_0029037.jpg
+HAM_0003729,ISIC_0026234,nv,follow_up,50.0,female,trunk,ISIC_0026234.jpg
+HAM_0005214,ISIC_0031114,nv,follow_up,75.0,female,lower extremity,ISIC_0031114.jpg
+HAM_0005927,ISIC_0028173,mel,histo,45.0,male,back,ISIC_0028173.jpg
+HAM_0000031,ISIC_0028177,nv,follow_up,45.0,female,trunk,ISIC_0028177.jpg
+HAM_0002774,ISIC_0029683,bkl,histo,65.0,male,unknown,ISIC_0029683.jpg
+HAM_0006181,ISIC_0026961,bkl,histo,65.0,male,upper extremity,ISIC_0026961.jpg
+HAM_0004843,ISIC_0031280,nv,follow_up,60.0,male,foot,ISIC_0031280.jpg
+HAM_0004920,ISIC_0030983,nv,follow_up,65.0,male,back,ISIC_0030983.jpg
+HAM_0001599,ISIC_0026066,nv,follow_up,50.0,male,lower extremity,ISIC_0026066.jpg
+HAM_0005650,ISIC_0030387,akiec,histo,65.0,male,lower extremity,ISIC_0030387.jpg
+HAM_0000863,ISIC_0028899,mel,histo,70.0,male,back,ISIC_0028899.jpg
+HAM_0001955,ISIC_0029304,nv,follow_up,35.0,male,trunk,ISIC_0029304.jpg
+HAM_0003887,ISIC_0032857,bcc,histo,65.0,male,face,ISIC_0032857.jpg
+HAM_0004471,ISIC_0027353,nv,follow_up,50.0,male,trunk,ISIC_0027353.jpg
+HAM_0007531,ISIC_0030837,nv,follow_up,45.0,male,abdomen,ISIC_0030837.jpg
+HAM_0006535,ISIC_0032069,nv,follow_up,45.0,female,upper extremity,ISIC_0032069.jpg
+HAM_0005509,ISIC_0032246,bcc,histo,70.0,female,upper extremity,ISIC_0032246.jpg
+HAM_0002357,ISIC_0030137,bkl,histo,70.0,male,neck,ISIC_0030137.jpg
+HAM_0001873,ISIC_0029283,nv,follow_up,50.0,female,trunk,ISIC_0029283.jpg
+HAM_0002952,ISIC_0033843,mel,histo,80.0,male,upper extremity,ISIC_0033843.jpg
+HAM_0000450,ISIC_0025059,nv,follow_up,40.0,female,lower extremity,ISIC_0025059.jpg
+HAM_0000871,ISIC_0030623,mel,histo,40.0,female,chest,ISIC_0030623.jpg
+HAM_0006666,ISIC_0032908,nv,histo,35.0,female,abdomen,ISIC_0032908.jpg
+HAM_0000065,ISIC_0028085,bcc,histo,50.0,female,abdomen,ISIC_0028085.jpg
+HAM_0005865,ISIC_0031522,bkl,histo,70.0,male,chest,ISIC_0031522.jpg
+HAM_0001760,ISIC_0024389,nv,follow_up,45.0,male,lower extremity,ISIC_0024389.jpg
+HAM_0002041,ISIC_0028532,nv,follow_up,35.0,male,abdomen,ISIC_0028532.jpg
+HAM_0007473,ISIC_0025858,nv,follow_up,60.0,male,upper extremity,ISIC_0025858.jpg
+HAM_0000116,ISIC_0031688,nv,follow_up,40.0,female,lower extremity,ISIC_0031688.jpg
+HAM_0000891,ISIC_0027963,nv,histo,30.0,female,lower extremity,ISIC_0027963.jpg
+HAM_0000228,ISIC_0025146,nv,follow_up,50.0,female,hand,ISIC_0025146.jpg
+HAM_0002193,ISIC_0031000,bkl,histo,85.0,male,upper extremity,ISIC_0031000.jpg
+HAM_0003866,ISIC_0024665,bcc,histo,65.0,female,abdomen,ISIC_0024665.jpg
+HAM_0007260,ISIC_0028336,bkl,histo,60.0,male,chest,ISIC_0028336.jpg
+HAM_0003094,ISIC_0027858,bcc,histo,75.0,male,upper extremity,ISIC_0027858.jpg
+HAM_0006147,ISIC_0033511,nv,histo,45.0,male,abdomen,ISIC_0033511.jpg
+HAM_0000214,ISIC_0033364,nv,consensus,25.0,female,foot,ISIC_0033364.jpg
+HAM_0003975,ISIC_0030098,nv,follow_up,40.0,female,lower extremity,ISIC_0030098.jpg
+HAM_0001685,ISIC_0027516,nv,follow_up,35.0,male,trunk,ISIC_0027516.jpg
+HAM_0002552,ISIC_0032936,mel,histo,25.0,male,upper extremity,ISIC_0032936.jpg
+HAM_0003328,ISIC_0026453,bcc,histo,55.0,female,back,ISIC_0026453.jpg
+HAM_0004587,ISIC_0034181,nv,consensus,55.0,male,unknown,ISIC_0034181.jpg
+HAM_0000813,ISIC_0024395,nv,follow_up,60.0,female,lower extremity,ISIC_0024395.jpg
+HAM_0003146,ISIC_0026992,akiec,histo,85.0,male,upper extremity,ISIC_0026992.jpg
+HAM_0000584,ISIC_0025888,nv,follow_up,35.0,female,lower extremity,ISIC_0025888.jpg
+HAM_0002334,ISIC_0027786,bcc,histo,55.0,male,back,ISIC_0027786.jpg
+HAM_0001187,ISIC_0027914,nv,follow_up,45.0,male,trunk,ISIC_0027914.jpg
+HAM_0005351,ISIC_0033549,nv,histo,20.0,female,lower extremity,ISIC_0033549.jpg
+HAM_0003559,ISIC_0027463,bkl,consensus,75.0,male,face,ISIC_0027463.jpg
+HAM_0003985,ISIC_0025570,nv,follow_up,40.0,male,lower extremity,ISIC_0025570.jpg
+HAM_0000140,ISIC_0030074,nv,histo,40.0,male,upper extremity,ISIC_0030074.jpg
+HAM_0002921,ISIC_0029308,bkl,histo,60.0,female,face,ISIC_0029308.jpg
+HAM_0003639,ISIC_0028894,nv,histo,60.0,female,abdomen,ISIC_0028894.jpg
+HAM_0005045,ISIC_0030701,nv,follow_up,40.0,female,trunk,ISIC_0030701.jpg
+HAM_0004469,ISIC_0025787,nv,follow_up,30.0,female,upper extremity,ISIC_0025787.jpg
+HAM_0000234,ISIC_0032431,nv,follow_up,65.0,male,abdomen,ISIC_0032431.jpg
+HAM_0006154,ISIC_0030592,nv,histo,20.0,male,lower extremity,ISIC_0030592.jpg
+HAM_0002741,ISIC_0027939,nv,follow_up,45.0,female,abdomen,ISIC_0027939.jpg
+HAM_0001907,ISIC_0025513,bcc,histo,40.0,male,back,ISIC_0025513.jpg
+HAM_0003659,ISIC_0033449,bkl,histo,85.0,male,upper extremity,ISIC_0033449.jpg
+HAM_0003027,ISIC_0031896,nv,consensus,35.0,female,back,ISIC_0031896.jpg
+HAM_0007133,ISIC_0027490,nv,histo,30.0,male,back,ISIC_0027490.jpg
+HAM_0002364,ISIC_0030348,nv,consensus,5.0,female,hand,ISIC_0030348.jpg
+HAM_0002680,ISIC_0031315,nv,follow_up,30.0,male,hand,ISIC_0031315.jpg
+HAM_0000529,ISIC_0030540,nv,follow_up,45.0,female,upper extremity,ISIC_0030540.jpg
+HAM_0006524,ISIC_0024763,akiec,histo,65.0,male,ear,ISIC_0024763.jpg
+HAM_0002538,ISIC_0032240,vasc,histo,65.0,female,abdomen,ISIC_0032240.jpg
+HAM_0006323,ISIC_0024680,nv,histo,75.0,female,lower extremity,ISIC_0024680.jpg
+HAM_0000601,ISIC_0026578,nv,follow_up,40.0,female,abdomen,ISIC_0026578.jpg
+HAM_0001502,ISIC_0027482,nv,follow_up,55.0,female,abdomen,ISIC_0027482.jpg
+HAM_0007623,ISIC_0025264,akiec,histo,75.0,male,back,ISIC_0025264.jpg
+HAM_0007504,ISIC_0026359,nv,histo,60.0,male,back,ISIC_0026359.jpg
+HAM_0007227,ISIC_0024973,df,histo,75.0,male,lower extremity,ISIC_0024973.jpg
+HAM_0006190,ISIC_0025507,bkl,histo,65.0,female,lower extremity,ISIC_0025507.jpg
+HAM_0002232,ISIC_0025825,akiec,histo,80.0,female,face,ISIC_0025825.jpg
+HAM_0003005,ISIC_0028304,nv,histo,60.0,female,back,ISIC_0028304.jpg
+HAM_0002371,ISIC_0032271,bkl,consensus,50.0,male,chest,ISIC_0032271.jpg
+HAM_0000193,ISIC_0027950,akiec,histo,60.0,female,face,ISIC_0027950.jpg
+HAM_0001665,ISIC_0027957,bkl,histo,50.0,male,lower extremity,ISIC_0027957.jpg
+HAM_0004991,ISIC_0028809,nv,histo,65.0,male,back,ISIC_0028809.jpg
+HAM_0005609,ISIC_0025847,nv,histo,40.0,female,back,ISIC_0025847.jpg
+HAM_0001872,ISIC_0031290,nv,histo,60.0,female,lower extremity,ISIC_0031290.jpg
+HAM_0005808,ISIC_0030496,nv,follow_up,65.0,male,lower extremity,ISIC_0030496.jpg
+HAM_0001047,ISIC_0028853,nv,follow_up,35.0,female,back,ISIC_0028853.jpg
+HAM_0005092,ISIC_0030232,nv,histo,20.0,female,lower extremity,ISIC_0030232.jpg
+HAM_0006665,ISIC_0030775,nv,follow_up,50.0,female,lower extremity,ISIC_0030775.jpg
+HAM_0006550,ISIC_0033406,nv,histo,50.0,female,lower extremity,ISIC_0033406.jpg
+HAM_0002099,ISIC_0026847,mel,histo,65.0,male,back,ISIC_0026847.jpg
+HAM_0007613,ISIC_0024912,nv,follow_up,45.0,male,trunk,ISIC_0024912.jpg
+HAM_0001956,ISIC_0030038,nv,consensus,30.0,female,back,ISIC_0030038.jpg
+HAM_0001794,ISIC_0032073,nv,follow_up,50.0,female,back,ISIC_0032073.jpg
+HAM_0007482,ISIC_0030004,nv,follow_up,65.0,male,trunk,ISIC_0030004.jpg
+HAM_0000467,ISIC_0030612,nv,follow_up,35.0,female,back,ISIC_0030612.jpg
+HAM_0001846,ISIC_0029457,nv,histo,20.0,female,upper extremity,ISIC_0029457.jpg
+HAM_0000941,ISIC_0025658,nv,follow_up,60.0,male,trunk,ISIC_0025658.jpg
+HAM_0004367,ISIC_0033396,nv,histo,80.0,male,back,ISIC_0033396.jpg
+HAM_0001691,ISIC_0029264,nv,follow_up,75.0,male,lower extremity,ISIC_0029264.jpg
+HAM_0003593,ISIC_0027478,bcc,histo,40.0,male,back,ISIC_0027478.jpg
+HAM_0000710,ISIC_0026276,bkl,confocal,75.0,female,face,ISIC_0026276.jpg
+HAM_0006206,ISIC_0030438,nv,follow_up,40.0,male,lower extremity,ISIC_0030438.jpg
+HAM_0005969,ISIC_0028257,nv,follow_up,35.0,male,abdomen,ISIC_0028257.jpg
+HAM_0002867,ISIC_0033536,akiec,histo,40.0,male,abdomen,ISIC_0033536.jpg
+HAM_0006528,ISIC_0034291,bkl,consensus,70.0,female,back,ISIC_0034291.jpg
+HAM_0002477,ISIC_0025145,mel,histo,80.0,female,lower extremity,ISIC_0025145.jpg
+HAM_0001491,ISIC_0027396,nv,follow_up,35.0,male,lower extremity,ISIC_0027396.jpg
+HAM_0001639,ISIC_0026160,nv,follow_up,55.0,female,trunk,ISIC_0026160.jpg
+HAM_0006926,ISIC_0030839,nv,histo,70.0,male,back,ISIC_0030839.jpg
+HAM_0002901,ISIC_0028722,nv,follow_up,40.0,male,trunk,ISIC_0028722.jpg
+HAM_0001516,ISIC_0027830,nv,follow_up,70.0,male,lower extremity,ISIC_0027830.jpg
+HAM_0005169,ISIC_0027557,nv,follow_up,50.0,female,trunk,ISIC_0027557.jpg
+HAM_0001057,ISIC_0024381,bkl,histo,75.0,female,back,ISIC_0024381.jpg
+HAM_0002267,ISIC_0026937,nv,follow_up,45.0,female,lower extremity,ISIC_0026937.jpg
+HAM_0002218,ISIC_0029448,vasc,histo,5.0,male,back,ISIC_0029448.jpg
+HAM_0006486,ISIC_0026880,nv,follow_up,25.0,female,lower extremity,ISIC_0026880.jpg
+HAM_0003563,ISIC_0030075,nv,follow_up,40.0,female,abdomen,ISIC_0030075.jpg
+HAM_0006354,ISIC_0032137,nv,follow_up,70.0,male,upper extremity,ISIC_0032137.jpg
+HAM_0002210,ISIC_0031627,nv,follow_up,50.0,female,lower extremity,ISIC_0031627.jpg
+HAM_0003133,ISIC_0032801,nv,histo,30.0,female,abdomen,ISIC_0032801.jpg
+HAM_0002174,ISIC_0025138,nv,follow_up,40.0,male,trunk,ISIC_0025138.jpg
+HAM_0003584,ISIC_0029875,nv,follow_up,50.0,female,abdomen,ISIC_0029875.jpg
+HAM_0001146,ISIC_0032480,nv,follow_up,75.0,male,trunk,ISIC_0032480.jpg
+HAM_0007138,ISIC_0028823,nv,histo,25.0,male,hand,ISIC_0028823.jpg
+HAM_0007075,ISIC_0032195,nv,histo,50.0,male,upper extremity,ISIC_0032195.jpg
+HAM_0000404,ISIC_0031241,nv,follow_up,35.0,male,foot,ISIC_0031241.jpg
+HAM_0004994,ISIC_0028839,nv,follow_up,40.0,female,abdomen,ISIC_0028839.jpg
+HAM_0002675,ISIC_0024969,nv,histo,30.0,female,upper extremity,ISIC_0024969.jpg
+HAM_0007465,ISIC_0031392,nv,follow_up,45.0,male,back,ISIC_0031392.jpg
+HAM_0004586,ISIC_0033329,nv,consensus,55.0,male,unknown,ISIC_0033329.jpg
+HAM_0002992,ISIC_0024627,nv,follow_up,75.0,male,trunk,ISIC_0024627.jpg
+HAM_0007343,ISIC_0032447,mel,histo,70.0,male,chest,ISIC_0032447.jpg
+HAM_0002579,ISIC_0031683,nv,follow_up,35.0,male,lower extremity,ISIC_0031683.jpg
+HAM_0004716,ISIC_0033282,nv,histo,40.0,female,upper extremity,ISIC_0033282.jpg
+HAM_0006955,ISIC_0025105,mel,histo,65.0,male,back,ISIC_0025105.jpg
+HAM_0001680,ISIC_0030125,nv,histo,55.0,male,lower extremity,ISIC_0030125.jpg
+HAM_0006342,ISIC_0024425,nv,histo,40.0,female,face,ISIC_0024425.jpg
+HAM_0002488,ISIC_0032645,mel,histo,50.0,male,face,ISIC_0032645.jpg
+HAM_0000967,ISIC_0025539,akiec,histo,75.0,male,lower extremity,ISIC_0025539.jpg
+HAM_0007251,ISIC_0024964,nv,follow_up,50.0,female,back,ISIC_0024964.jpg
+HAM_0002484,ISIC_0029194,nv,histo,30.0,male,upper extremity,ISIC_0029194.jpg
+HAM_0005188,ISIC_0024824,nv,histo,50.0,female,upper extremity,ISIC_0024824.jpg
+HAM_0003276,ISIC_0025782,nv,histo,35.0,female,trunk,ISIC_0025782.jpg
+HAM_0004806,ISIC_0032327,nv,histo,80.0,male,back,ISIC_0032327.jpg
+HAM_0006298,ISIC_0030613,nv,follow_up,40.0,female,abdomen,ISIC_0030613.jpg
+HAM_0007009,ISIC_0032384,bcc,histo,50.0,male,back,ISIC_0032384.jpg
+HAM_0000410,ISIC_0031796,nv,histo,55.0,female,upper extremity,ISIC_0031796.jpg
+HAM_0002419,ISIC_0032359,bkl,consensus,75.0,female,trunk,ISIC_0032359.jpg
+HAM_0000394,ISIC_0034095,bcc,histo,25.0,male,back,ISIC_0034095.jpg
+HAM_0001851,ISIC_0027015,nv,follow_up,45.0,male,foot,ISIC_0027015.jpg
+HAM_0004454,ISIC_0029834,nv,follow_up,25.0,male,trunk,ISIC_0029834.jpg
+HAM_0000468,ISIC_0028591,nv,histo,5.0,female,lower extremity,ISIC_0028591.jpg
+HAM_0001052,ISIC_0031053,nv,histo,30.0,male,lower extremity,ISIC_0031053.jpg
+HAM_0003658,ISIC_0026379,nv,follow_up,45.0,male,trunk,ISIC_0026379.jpg
+HAM_0002726,ISIC_0025860,nv,consensus,5.0,male,foot,ISIC_0025860.jpg
+HAM_0000623,ISIC_0032004,nv,follow_up,50.0,male,lower extremity,ISIC_0032004.jpg
+HAM_0006409,ISIC_0028987,nv,histo,60.0,female,upper extremity,ISIC_0028987.jpg
+HAM_0004936,ISIC_0025573,mel,histo,80.0,male,chest,ISIC_0025573.jpg
+HAM_0006154,ISIC_0030082,nv,histo,20.0,male,lower extremity,ISIC_0030082.jpg
+HAM_0006515,ISIC_0025828,nv,follow_up,40.0,female,abdomen,ISIC_0025828.jpg
+HAM_0002628,ISIC_0031204,nv,histo,50.0,male,lower extremity,ISIC_0031204.jpg
+HAM_0003188,ISIC_0024730,nv,histo,30.0,female,abdomen,ISIC_0024730.jpg
+HAM_0000746,ISIC_0027023,bkl,histo,60.0,male,face,ISIC_0027023.jpg
+HAM_0004116,ISIC_0026613,nv,follow_up,40.0,female,lower extremity,ISIC_0026613.jpg
+HAM_0003133,ISIC_0032794,nv,histo,30.0,female,abdomen,ISIC_0032794.jpg
+HAM_0003953,ISIC_0027158,nv,follow_up,45.0,male,back,ISIC_0027158.jpg
+HAM_0001974,ISIC_0033807,mel,histo,65.0,female,lower extremity,ISIC_0033807.jpg
+HAM_0005670,ISIC_0030253,nv,histo,20.0,female,upper extremity,ISIC_0030253.jpg
+HAM_0001734,ISIC_0033496,mel,histo,55.0,male,upper extremity,ISIC_0033496.jpg
+HAM_0005003,ISIC_0026689,nv,follow_up,35.0,male,trunk,ISIC_0026689.jpg
+HAM_0000752,ISIC_0026419,nv,histo,15.0,male,lower extremity,ISIC_0026419.jpg
+HAM_0004166,ISIC_0028313,nv,follow_up,45.0,male,back,ISIC_0028313.jpg
+HAM_0003031,ISIC_0030445,mel,histo,75.0,male,back,ISIC_0030445.jpg
+HAM_0007430,ISIC_0029088,nv,follow_up,60.0,female,lower extremity,ISIC_0029088.jpg
+HAM_0000854,ISIC_0029534,nv,histo,65.0,male,face,ISIC_0029534.jpg
+HAM_0003140,ISIC_0030459,bkl,histo,70.0,female,lower extremity,ISIC_0030459.jpg
+HAM_0003428,ISIC_0024652,mel,histo,85.0,female,upper extremity,ISIC_0024652.jpg
+HAM_0007367,ISIC_0033658,nv,histo,5.0,male,trunk,ISIC_0033658.jpg
+HAM_0007148,ISIC_0033965,nv,histo,40.0,male,back,ISIC_0033965.jpg
+HAM_0006566,ISIC_0033569,mel,histo,65.0,male,back,ISIC_0033569.jpg
+HAM_0003572,ISIC_0029817,nv,follow_up,25.0,female,back,ISIC_0029817.jpg
+HAM_0001113,ISIC_0031900,mel,histo,55.0,male,back,ISIC_0031900.jpg
+HAM_0007396,ISIC_0033891,df,consensus,35.0,female,lower extremity,ISIC_0033891.jpg
+HAM_0003573,ISIC_0026447,nv,follow_up,40.0,male,lower extremity,ISIC_0026447.jpg
+HAM_0006886,ISIC_0033204,mel,histo,55.0,male,back,ISIC_0033204.jpg
+HAM_0001570,ISIC_0033178,mel,histo,55.0,male,back,ISIC_0033178.jpg
+HAM_0003219,ISIC_0024737,nv,follow_up,50.0,male,lower extremity,ISIC_0024737.jpg
+HAM_0002611,ISIC_0026192,bcc,histo,70.0,male,back,ISIC_0026192.jpg
+HAM_0005657,ISIC_0024572,bcc,histo,75.0,female,back,ISIC_0024572.jpg
+HAM_0003164,ISIC_0027897,nv,histo,30.0,female,trunk,ISIC_0027897.jpg
+HAM_0005176,ISIC_0031117,nv,histo,70.0,male,back,ISIC_0031117.jpg
+HAM_0005893,ISIC_0034236,mel,histo,55.0,male,trunk,ISIC_0034236.jpg
+HAM_0006372,ISIC_0033220,nv,histo,35.0,male,back,ISIC_0033220.jpg
+HAM_0000947,ISIC_0025959,nv,histo,55.0,female,abdomen,ISIC_0025959.jpg
+HAM_0007381,ISIC_0029778,bkl,consensus,85.0,female,face,ISIC_0029778.jpg
+HAM_0004772,ISIC_0027223,nv,follow_up,35.0,female,back,ISIC_0027223.jpg
+HAM_0007366,ISIC_0032062,nv,follow_up,50.0,female,trunk,ISIC_0032062.jpg
+HAM_0003980,ISIC_0026712,nv,histo,65.0,female,back,ISIC_0026712.jpg
+HAM_0005335,ISIC_0028389,bkl,histo,40.0,male,upper extremity,ISIC_0028389.jpg
+HAM_0001629,ISIC_0032317,nv,follow_up,50.0,female,trunk,ISIC_0032317.jpg
+HAM_0005357,ISIC_0029981,nv,follow_up,40.0,female,upper extremity,ISIC_0029981.jpg
+HAM_0001801,ISIC_0033293,nv,histo,35.0,female,abdomen,ISIC_0033293.jpg
+HAM_0006181,ISIC_0030849,bkl,histo,65.0,male,upper extremity,ISIC_0030849.jpg
+HAM_0007142,ISIC_0025255,nv,follow_up,50.0,female,lower extremity,ISIC_0025255.jpg
+HAM_0004788,ISIC_0033480,bkl,consensus,85.0,male,trunk,ISIC_0033480.jpg
+HAM_0001067,ISIC_0028813,nv,follow_up,40.0,male,lower extremity,ISIC_0028813.jpg
+HAM_0001605,ISIC_0028881,bkl,histo,75.0,male,upper extremity,ISIC_0028881.jpg
+HAM_0000083,ISIC_0028622,bkl,confocal,60.0,female,face,ISIC_0028622.jpg
+HAM_0002003,ISIC_0031934,nv,histo,20.0,male,back,ISIC_0031934.jpg
+HAM_0003256,ISIC_0028218,mel,histo,60.0,male,back,ISIC_0028218.jpg
+HAM_0006364,ISIC_0029027,nv,histo,30.0,female,back,ISIC_0029027.jpg
+HAM_0004536,ISIC_0025644,bcc,histo,40.0,female,back,ISIC_0025644.jpg
+HAM_0006100,ISIC_0032288,nv,follow_up,50.0,female,foot,ISIC_0032288.jpg
+HAM_0000794,ISIC_0026340,nv,histo,40.0,female,lower extremity,ISIC_0026340.jpg
+HAM_0002444,ISIC_0029852,nv,follow_up,35.0,female,upper extremity,ISIC_0029852.jpg
+HAM_0000611,ISIC_0033804,mel,histo,30.0,female,back,ISIC_0033804.jpg
+HAM_0005215,ISIC_0028406,vasc,consensus,80.0,male,abdomen,ISIC_0028406.jpg
+HAM_0006835,ISIC_0026577,nv,histo,75.0,male,chest,ISIC_0026577.jpg
+HAM_0006192,ISIC_0027416,nv,follow_up,50.0,male,trunk,ISIC_0027416.jpg
+HAM_0007124,ISIC_0034311,nv,histo,55.0,male,back,ISIC_0034311.jpg
+HAM_0006496,ISIC_0033104,nv,histo,55.0,female,lower extremity,ISIC_0033104.jpg
+HAM_0003099,ISIC_0025734,nv,histo,25.0,male,back,ISIC_0025734.jpg
+HAM_0000552,ISIC_0028872,akiec,histo,55.0,male,lower extremity,ISIC_0028872.jpg
+HAM_0003237,ISIC_0028595,nv,follow_up,65.0,male,lower extremity,ISIC_0028595.jpg
+HAM_0001000,ISIC_0033353,nv,consensus,,unknown,unknown,ISIC_0033353.jpg
+HAM_0002594,ISIC_0031047,nv,follow_up,45.0,female,upper extremity,ISIC_0031047.jpg
+HAM_0007406,ISIC_0028253,nv,follow_up,35.0,female,trunk,ISIC_0028253.jpg
+HAM_0004361,ISIC_0030515,nv,follow_up,45.0,male,foot,ISIC_0030515.jpg
+HAM_0000294,ISIC_0033461,nv,histo,40.0,male,lower extremity,ISIC_0033461.jpg
+HAM_0006673,ISIC_0033199,bkl,consensus,60.0,female,face,ISIC_0033199.jpg
+HAM_0003602,ISIC_0033004,mel,histo,30.0,female,upper extremity,ISIC_0033004.jpg
+HAM_0001832,ISIC_0031030,nv,follow_up,45.0,female,lower extremity,ISIC_0031030.jpg
+HAM_0005490,ISIC_0033931,mel,histo,70.0,male,upper extremity,ISIC_0033931.jpg
+HAM_0004224,ISIC_0027194,bkl,confocal,80.0,male,face,ISIC_0027194.jpg
+HAM_0004864,ISIC_0024682,nv,histo,20.0,female,upper extremity,ISIC_0024682.jpg
+HAM_0005995,ISIC_0033331,nv,histo,30.0,female,lower extremity,ISIC_0033331.jpg
+HAM_0005147,ISIC_0029076,nv,follow_up,80.0,male,trunk,ISIC_0029076.jpg
+HAM_0006574,ISIC_0030698,bkl,histo,40.0,male,back,ISIC_0030698.jpg
+HAM_0007110,ISIC_0026861,bkl,histo,85.0,female,face,ISIC_0026861.jpg
+HAM_0005404,ISIC_0029455,bkl,consensus,70.0,male,face,ISIC_0029455.jpg
+HAM_0002194,ISIC_0025814,mel,histo,65.0,male,back,ISIC_0025814.jpg
+HAM_0006796,ISIC_0025707,vasc,consensus,35.0,male,trunk,ISIC_0025707.jpg
+HAM_0007018,ISIC_0027006,bkl,histo,75.0,male,chest,ISIC_0027006.jpg
+HAM_0004615,ISIC_0033094,nv,histo,35.0,male,trunk,ISIC_0033094.jpg
+HAM_0001742,ISIC_0028456,nv,follow_up,40.0,female,back,ISIC_0028456.jpg
+HAM_0002099,ISIC_0028460,mel,histo,65.0,male,back,ISIC_0028460.jpg
+HAM_0003539,ISIC_0025897,nv,consensus,75.0,male,back,ISIC_0025897.jpg
+HAM_0002735,ISIC_0029992,nv,follow_up,50.0,male,trunk,ISIC_0029992.jpg
+HAM_0001224,ISIC_0030777,nv,follow_up,50.0,female,trunk,ISIC_0030777.jpg
+HAM_0007508,ISIC_0025763,nv,histo,50.0,male,chest,ISIC_0025763.jpg
+HAM_0006737,ISIC_0029302,bkl,histo,45.0,female,face,ISIC_0029302.jpg
+HAM_0002208,ISIC_0033940,nv,histo,20.0,female,lower extremity,ISIC_0033940.jpg
+HAM_0005104,ISIC_0030204,nv,follow_up,35.0,male,back,ISIC_0030204.jpg
+HAM_0007437,ISIC_0032020,nv,consensus,0.0,female,lower extremity,ISIC_0032020.jpg
+HAM_0001600,ISIC_0025891,mel,histo,65.0,female,lower extremity,ISIC_0025891.jpg
+HAM_0000776,ISIC_0027339,nv,follow_up,50.0,female,lower extremity,ISIC_0027339.jpg
+HAM_0001141,ISIC_0028918,nv,histo,25.0,male,back,ISIC_0028918.jpg
+HAM_0000876,ISIC_0032396,mel,histo,55.0,male,abdomen,ISIC_0032396.jpg
+HAM_0007112,ISIC_0027757,nv,histo,10.0,female,back,ISIC_0027757.jpg
+HAM_0000458,ISIC_0025714,nv,follow_up,20.0,male,back,ISIC_0025714.jpg
+HAM_0004069,ISIC_0029589,nv,histo,70.0,male,neck,ISIC_0029589.jpg
+HAM_0002488,ISIC_0032807,mel,histo,50.0,male,face,ISIC_0032807.jpg
+HAM_0000385,ISIC_0024611,nv,follow_up,50.0,female,back,ISIC_0024611.jpg
+HAM_0007341,ISIC_0033758,bkl,histo,50.0,female,lower extremity,ISIC_0033758.jpg
+HAM_0007605,ISIC_0024699,nv,follow_up,25.0,female,trunk,ISIC_0024699.jpg
+HAM_0000769,ISIC_0029279,akiec,histo,80.0,male,lower extremity,ISIC_0029279.jpg
+HAM_0001645,ISIC_0032601,nv,histo,50.0,female,abdomen,ISIC_0032601.jpg
+HAM_0004280,ISIC_0030905,nv,follow_up,50.0,male,back,ISIC_0030905.jpg
+HAM_0001239,ISIC_0031640,bcc,histo,65.0,female,scalp,ISIC_0031640.jpg
+HAM_0000838,ISIC_0027029,nv,follow_up,45.0,male,upper extremity,ISIC_0027029.jpg
+HAM_0003957,ISIC_0030653,mel,histo,65.0,female,back,ISIC_0030653.jpg
+HAM_0001941,ISIC_0024790,nv,histo,75.0,male,back,ISIC_0024790.jpg
+HAM_0001001,ISIC_0028378,nv,histo,40.0,female,back,ISIC_0028378.jpg
+HAM_0007179,ISIC_0027151,bkl,histo,0.0,female,back,ISIC_0027151.jpg
+HAM_0006380,ISIC_0031417,mel,histo,35.0,female,upper extremity,ISIC_0031417.jpg
+HAM_0002893,ISIC_0025037,nv,follow_up,75.0,male,trunk,ISIC_0025037.jpg
+HAM_0005240,ISIC_0030169,nv,follow_up,65.0,male,abdomen,ISIC_0030169.jpg
+HAM_0006787,ISIC_0026471,df,consensus,60.0,male,lower extremity,ISIC_0026471.jpg
+HAM_0000118,ISIC_0027419,bkl,histo,80.0,male,scalp,ISIC_0027419.jpg
+HAM_0004127,ISIC_0027073,nv,histo,55.0,male,back,ISIC_0027073.jpg
+HAM_0004990,ISIC_0028433,nv,follow_up,40.0,male,trunk,ISIC_0028433.jpg
+HAM_0005777,ISIC_0034208,mel,histo,60.0,male,chest,ISIC_0034208.jpg
+HAM_0001729,ISIC_0028325,mel,histo,85.0,male,upper extremity,ISIC_0028325.jpg
+HAM_0005513,ISIC_0033214,nv,histo,5.0,female,back,ISIC_0033214.jpg
+HAM_0002796,ISIC_0027654,nv,histo,20.0,female,abdomen,ISIC_0027654.jpg
+HAM_0005838,ISIC_0030888,nv,follow_up,45.0,female,abdomen,ISIC_0030888.jpg
+HAM_0006610,ISIC_0033250,nv,histo,45.0,female,upper extremity,ISIC_0033250.jpg
+HAM_0007364,ISIC_0029917,bcc,histo,80.0,male,back,ISIC_0029917.jpg
+HAM_0000397,ISIC_0029499,nv,histo,35.0,male,trunk,ISIC_0029499.jpg
+HAM_0001070,ISIC_0027499,nv,follow_up,40.0,female,trunk,ISIC_0027499.jpg
+HAM_0007526,ISIC_0030244,df,histo,50.0,male,lower extremity,ISIC_0030244.jpg
+HAM_0004600,ISIC_0028865,nv,histo,45.0,male,back,ISIC_0028865.jpg
+HAM_0005021,ISIC_0033454,mel,histo,75.0,male,face,ISIC_0033454.jpg
+HAM_0001321,ISIC_0033471,nv,histo,70.0,male,chest,ISIC_0033471.jpg
+HAM_0001964,ISIC_0032149,mel,histo,50.0,male,neck,ISIC_0032149.jpg
+HAM_0005387,ISIC_0026488,nv,histo,30.0,male,neck,ISIC_0026488.jpg
+HAM_0002111,ISIC_0031534,nv,follow_up,45.0,male,abdomen,ISIC_0031534.jpg
+HAM_0001257,ISIC_0024614,nv,follow_up,35.0,female,abdomen,ISIC_0024614.jpg
+HAM_0007394,ISIC_0030864,nv,follow_up,45.0,female,trunk,ISIC_0030864.jpg
+HAM_0003767,ISIC_0030247,nv,histo,60.0,male,upper extremity,ISIC_0030247.jpg
+HAM_0007547,ISIC_0025429,nv,follow_up,65.0,male,abdomen,ISIC_0025429.jpg
+HAM_0002686,ISIC_0031716,bkl,histo,70.0,female,lower extremity,ISIC_0031716.jpg
+HAM_0003762,ISIC_0024736,nv,follow_up,40.0,male,trunk,ISIC_0024736.jpg
+HAM_0001831,ISIC_0029556,nv,follow_up,60.0,male,back,ISIC_0029556.jpg
+HAM_0007202,ISIC_0027898,nv,histo,75.0,male,back,ISIC_0027898.jpg
+HAM_0006681,ISIC_0030219,nv,histo,70.0,female,back,ISIC_0030219.jpg
+HAM_0000261,ISIC_0030053,nv,histo,65.0,female,upper extremity,ISIC_0030053.jpg
+HAM_0006654,ISIC_0033910,bkl,histo,75.0,male,back,ISIC_0033910.jpg
+HAM_0006489,ISIC_0029624,nv,follow_up,45.0,female,trunk,ISIC_0029624.jpg
+HAM_0006052,ISIC_0025476,nv,histo,60.0,female,face,ISIC_0025476.jpg
+HAM_0001840,ISIC_0025490,nv,follow_up,55.0,male,abdomen,ISIC_0025490.jpg
+HAM_0006879,ISIC_0029573,akiec,histo,70.0,male,lower extremity,ISIC_0029573.jpg
+HAM_0003255,ISIC_0026172,nv,follow_up,50.0,female,lower extremity,ISIC_0026172.jpg
+HAM_0002009,ISIC_0033165,nv,histo,60.0,female,back,ISIC_0033165.jpg
+HAM_0004449,ISIC_0032332,nv,follow_up,35.0,female,lower extremity,ISIC_0032332.jpg
+HAM_0006279,ISIC_0027195,nv,follow_up,25.0,female,neck,ISIC_0027195.jpg
+HAM_0002236,ISIC_0027894,nv,follow_up,45.0,female,abdomen,ISIC_0027894.jpg
+HAM_0003074,ISIC_0029816,nv,follow_up,35.0,male,lower extremity,ISIC_0029816.jpg
+HAM_0005372,ISIC_0030476,nv,follow_up,55.0,female,unknown,ISIC_0030476.jpg
+HAM_0001172,ISIC_0024821,nv,consensus,65.0,male,back,ISIC_0024821.jpg
+HAM_0005709,ISIC_0028569,nv,follow_up,70.0,male,lower extremity,ISIC_0028569.jpg
+HAM_0000655,ISIC_0028283,bcc,histo,70.0,female,neck,ISIC_0028283.jpg
+HAM_0004064,ISIC_0024399,nv,follow_up,50.0,female,back,ISIC_0024399.jpg
+HAM_0005213,ISIC_0033356,nv,histo,30.0,female,chest,ISIC_0033356.jpg
+HAM_0005290,ISIC_0026703,nv,follow_up,65.0,male,trunk,ISIC_0026703.jpg
+HAM_0005040,ISIC_0033805,mel,histo,40.0,female,upper extremity,ISIC_0033805.jpg
+HAM_0004771,ISIC_0024622,nv,follow_up,55.0,male,trunk,ISIC_0024622.jpg
+HAM_0004255,ISIC_0033264,bkl,histo,85.0,male,back,ISIC_0033264.jpg
+HAM_0005793,ISIC_0024629,nv,follow_up,65.0,male,trunk,ISIC_0024629.jpg
+HAM_0000729,ISIC_0030120,nv,follow_up,45.0,male,trunk,ISIC_0030120.jpg
+HAM_0005612,ISIC_0024981,bkl,histo,80.0,male,scalp,ISIC_0024981.jpg
+HAM_0003738,ISIC_0032139,bcc,histo,85.0,female,face,ISIC_0032139.jpg
+HAM_0002737,ISIC_0029795,nv,follow_up,50.0,male,abdomen,ISIC_0029795.jpg
+HAM_0000937,ISIC_0025344,nv,follow_up,40.0,female,trunk,ISIC_0025344.jpg
+HAM_0003109,ISIC_0028946,nv,follow_up,40.0,male,neck,ISIC_0028946.jpg
+HAM_0002732,ISIC_0033874,mel,histo,65.0,male,chest,ISIC_0033874.jpg
+HAM_0005261,ISIC_0027390,nv,histo,35.0,female,abdomen,ISIC_0027390.jpg
+HAM_0003700,ISIC_0029606,mel,histo,40.0,female,lower extremity,ISIC_0029606.jpg
+HAM_0001982,ISIC_0030173,bkl,consensus,45.0,male,chest,ISIC_0030173.jpg
+HAM_0005409,ISIC_0032531,mel,histo,45.0,male,back,ISIC_0032531.jpg
+HAM_0002307,ISIC_0032154,akiec,histo,75.0,male,chest,ISIC_0032154.jpg
+HAM_0004946,ISIC_0030425,nv,histo,55.0,female,lower extremity,ISIC_0030425.jpg
+HAM_0005809,ISIC_0034107,mel,histo,40.0,female,chest,ISIC_0034107.jpg
+HAM_0003833,ISIC_0025945,nv,histo,75.0,female,lower extremity,ISIC_0025945.jpg
+HAM_0001814,ISIC_0028567,mel,histo,65.0,female,foot,ISIC_0028567.jpg
+HAM_0003176,ISIC_0030756,mel,histo,85.0,male,chest,ISIC_0030756.jpg
+HAM_0000114,ISIC_0029674,bkl,histo,65.0,male,face,ISIC_0029674.jpg
+HAM_0006652,ISIC_0030123,bkl,consensus,65.0,female,chest,ISIC_0030123.jpg
+HAM_0001781,ISIC_0031987,bkl,consensus,30.0,female,back,ISIC_0031987.jpg
+HAM_0003434,ISIC_0031126,nv,histo,30.0,female,neck,ISIC_0031126.jpg
+HAM_0004275,ISIC_0026921,nv,histo,70.0,female,back,ISIC_0026921.jpg
+HAM_0005536,ISIC_0026798,bcc,histo,45.0,male,lower extremity,ISIC_0026798.jpg
+HAM_0007113,ISIC_0027522,vasc,consensus,55.0,male,abdomen,ISIC_0027522.jpg
+HAM_0005260,ISIC_0025485,bkl,histo,65.0,male,scalp,ISIC_0025485.jpg
+HAM_0003123,ISIC_0028816,akiec,histo,60.0,male,face,ISIC_0028816.jpg
+HAM_0001300,ISIC_0029497,nv,follow_up,40.0,male,upper extremity,ISIC_0029497.jpg
+HAM_0003845,ISIC_0033601,bkl,histo,40.0,female,trunk,ISIC_0033601.jpg
+HAM_0003243,ISIC_0026279,nv,histo,30.0,female,upper extremity,ISIC_0026279.jpg
+HAM_0004017,ISIC_0030351,nv,follow_up,50.0,female,upper extremity,ISIC_0030351.jpg
+HAM_0001371,ISIC_0029322,nv,follow_up,50.0,female,trunk,ISIC_0029322.jpg
+HAM_0003560,ISIC_0028136,nv,follow_up,60.0,male,abdomen,ISIC_0028136.jpg
+HAM_0006541,ISIC_0024883,bkl,histo,35.0,female,lower extremity,ISIC_0024883.jpg
+HAM_0002246,ISIC_0030702,nv,follow_up,20.0,male,trunk,ISIC_0030702.jpg
+HAM_0006633,ISIC_0028598,nv,histo,40.0,female,trunk,ISIC_0028598.jpg
+HAM_0000604,ISIC_0029208,nv,histo,35.0,male,ear,ISIC_0029208.jpg
+HAM_0004322,ISIC_0027142,bkl,consensus,55.0,male,trunk,ISIC_0027142.jpg
+HAM_0003137,ISIC_0034184,nv,histo,40.0,female,lower extremity,ISIC_0034184.jpg
+HAM_0004589,ISIC_0033197,nv,consensus,55.0,male,unknown,ISIC_0033197.jpg
+HAM_0003259,ISIC_0032895,nv,histo,40.0,male,lower extremity,ISIC_0032895.jpg
+HAM_0003728,ISIC_0034167,bkl,consensus,70.0,male,back,ISIC_0034167.jpg
+HAM_0005926,ISIC_0027069,mel,histo,75.0,male,back,ISIC_0027069.jpg
+HAM_0004402,ISIC_0025397,nv,follow_up,45.0,female,upper extremity,ISIC_0025397.jpg
+HAM_0005594,ISIC_0033703,nv,histo,40.0,female,neck,ISIC_0033703.jpg
+HAM_0004641,ISIC_0025099,bkl,histo,60.0,male,abdomen,ISIC_0025099.jpg
+HAM_0000713,ISIC_0031174,nv,follow_up,55.0,male,abdomen,ISIC_0031174.jpg
+HAM_0004764,ISIC_0025270,nv,follow_up,60.0,male,abdomen,ISIC_0025270.jpg
+HAM_0003341,ISIC_0027212,nv,follow_up,55.0,male,lower extremity,ISIC_0027212.jpg
+HAM_0006340,ISIC_0028639,nv,follow_up,50.0,male,face,ISIC_0028639.jpg
+HAM_0002530,ISIC_0028239,nv,follow_up,45.0,female,lower extremity,ISIC_0028239.jpg
+HAM_0006360,ISIC_0027926,nv,follow_up,55.0,female,abdomen,ISIC_0027926.jpg
+HAM_0000476,ISIC_0028293,nv,histo,70.0,male,foot,ISIC_0028293.jpg
+HAM_0005060,ISIC_0031975,nv,histo,75.0,male,upper extremity,ISIC_0031975.jpg
+HAM_0006174,ISIC_0028116,nv,histo,75.0,male,back,ISIC_0028116.jpg
+HAM_0006846,ISIC_0027199,nv,follow_up,45.0,male,lower extremity,ISIC_0027199.jpg
+HAM_0003869,ISIC_0025766,mel,histo,50.0,male,lower extremity,ISIC_0025766.jpg
+HAM_0005023,ISIC_0031805,nv,follow_up,40.0,female,lower extremity,ISIC_0031805.jpg
+HAM_0005135,ISIC_0033016,nv,histo,15.0,male,back,ISIC_0033016.jpg
+HAM_0001014,ISIC_0032423,nv,histo,70.0,male,back,ISIC_0032423.jpg
+HAM_0006394,ISIC_0027635,nv,follow_up,50.0,male,foot,ISIC_0027635.jpg
+HAM_0000395,ISIC_0025421,nv,histo,40.0,male,upper extremity,ISIC_0025421.jpg
+HAM_0005156,ISIC_0033330,nv,consensus,,unknown,unknown,ISIC_0033330.jpg
+HAM_0001397,ISIC_0026796,mel,histo,70.0,male,back,ISIC_0026796.jpg
+HAM_0005334,ISIC_0031298,bcc,histo,75.0,male,upper extremity,ISIC_0031298.jpg
+HAM_0002980,ISIC_0030395,nv,follow_up,40.0,male,trunk,ISIC_0030395.jpg
+HAM_0007541,ISIC_0032573,nv,histo,30.0,male,abdomen,ISIC_0032573.jpg
+HAM_0003556,ISIC_0033175,mel,histo,60.0,male,lower extremity,ISIC_0033175.jpg
+HAM_0002587,ISIC_0030485,nv,consensus,60.0,female,abdomen,ISIC_0030485.jpg
+HAM_0002888,ISIC_0025571,nv,histo,50.0,male,trunk,ISIC_0025571.jpg
+HAM_0003365,ISIC_0033890,nv,consensus,45.0,female,unknown,ISIC_0033890.jpg
+HAM_0005154,ISIC_0030977,nv,consensus,55.0,male,back,ISIC_0030977.jpg
+HAM_0005971,ISIC_0029539,bcc,histo,40.0,male,back,ISIC_0029539.jpg
+HAM_0000148,ISIC_0028768,nv,follow_up,75.0,female,lower extremity,ISIC_0028768.jpg
+HAM_0000712,ISIC_0028434,nv,follow_up,45.0,male,abdomen,ISIC_0028434.jpg
+HAM_0003981,ISIC_0025731,bcc,histo,65.0,male,trunk,ISIC_0025731.jpg
+HAM_0005627,ISIC_0033607,mel,histo,45.0,male,back,ISIC_0033607.jpg
+HAM_0002187,ISIC_0028981,nv,histo,25.0,female,lower extremity,ISIC_0028981.jpg
+HAM_0002581,ISIC_0032470,nv,histo,40.0,male,back,ISIC_0032470.jpg
+HAM_0006973,ISIC_0029377,nv,follow_up,60.0,male,trunk,ISIC_0029377.jpg
+HAM_0002108,ISIC_0025457,nv,follow_up,50.0,male,abdomen,ISIC_0025457.jpg
+HAM_0005017,ISIC_0025310,nv,histo,75.0,female,back,ISIC_0025310.jpg
+HAM_0002959,ISIC_0025362,bcc,histo,65.0,female,face,ISIC_0025362.jpg
+HAM_0001102,ISIC_0029903,nv,follow_up,55.0,male,trunk,ISIC_0029903.jpg
+HAM_0000176,ISIC_0033696,mel,histo,65.0,male,upper extremity,ISIC_0033696.jpg
+HAM_0001231,ISIC_0025878,nv,follow_up,45.0,male,trunk,ISIC_0025878.jpg
+HAM_0003318,ISIC_0031979,nv,follow_up,45.0,female,back,ISIC_0031979.jpg
+HAM_0001211,ISIC_0033781,nv,histo,50.0,male,chest,ISIC_0033781.jpg
+HAM_0001314,ISIC_0029675,nv,follow_up,60.0,male,upper extremity,ISIC_0029675.jpg
+HAM_0006188,ISIC_0024330,df,consensus,40.0,male,lower extremity,ISIC_0024330.jpg
+HAM_0006470,ISIC_0027978,nv,histo,60.0,male,back,ISIC_0027978.jpg
+HAM_0000494,ISIC_0032557,vasc,histo,55.0,male,lower extremity,ISIC_0032557.jpg
+HAM_0003442,ISIC_0027929,nv,follow_up,45.0,male,back,ISIC_0027929.jpg
+HAM_0001802,ISIC_0030224,nv,follow_up,55.0,female,abdomen,ISIC_0030224.jpg
+HAM_0004833,ISIC_0026133,nv,histo,75.0,male,back,ISIC_0026133.jpg
+HAM_0003137,ISIC_0033233,nv,histo,40.0,female,lower extremity,ISIC_0033233.jpg
+HAM_0005392,ISIC_0024436,bcc,histo,80.0,male,back,ISIC_0024436.jpg
+HAM_0006431,ISIC_0031992,nv,follow_up,65.0,male,lower extremity,ISIC_0031992.jpg
+HAM_0000774,ISIC_0029707,nv,follow_up,55.0,female,lower extremity,ISIC_0029707.jpg
+HAM_0000815,ISIC_0026023,nv,histo,30.0,female,hand,ISIC_0026023.jpg
+HAM_0000910,ISIC_0027797,mel,histo,50.0,female,back,ISIC_0027797.jpg
+HAM_0004607,ISIC_0026150,mel,histo,50.0,female,back,ISIC_0026150.jpg
+HAM_0007386,ISIC_0024568,nv,follow_up,40.0,male,lower extremity,ISIC_0024568.jpg
+HAM_0005991,ISIC_0031505,nv,follow_up,45.0,female,trunk,ISIC_0031505.jpg
+HAM_0003782,ISIC_0029744,mel,histo,35.0,female,abdomen,ISIC_0029744.jpg
+HAM_0006129,ISIC_0027849,nv,histo,45.0,male,lower extremity,ISIC_0027849.jpg
+HAM_0003525,ISIC_0026141,nv,histo,60.0,female,trunk,ISIC_0026141.jpg
+HAM_0005683,ISIC_0025416,nv,follow_up,50.0,female,trunk,ISIC_0025416.jpg
+HAM_0003700,ISIC_0033616,mel,histo,40.0,female,lower extremity,ISIC_0033616.jpg
+HAM_0004607,ISIC_0031642,mel,histo,50.0,female,back,ISIC_0031642.jpg
+HAM_0004091,ISIC_0032675,bkl,histo,75.0,male,back,ISIC_0032675.jpg
+HAM_0001029,ISIC_0024384,nv,follow_up,35.0,male,lower extremity,ISIC_0024384.jpg
+HAM_0005469,ISIC_0026643,bcc,histo,75.0,male,lower extremity,ISIC_0026643.jpg
+HAM_0002898,ISIC_0033179,nv,histo,80.0,female,upper extremity,ISIC_0033179.jpg
+HAM_0003929,ISIC_0027792,nv,follow_up,75.0,male,back,ISIC_0027792.jpg
+HAM_0001356,ISIC_0026333,nv,consensus,60.0,female,chest,ISIC_0026333.jpg
+HAM_0007265,ISIC_0033447,nv,histo,20.0,male,chest,ISIC_0033447.jpg
+HAM_0001600,ISIC_0024675,mel,histo,65.0,female,lower extremity,ISIC_0024675.jpg
+HAM_0003626,ISIC_0030288,nv,follow_up,55.0,male,trunk,ISIC_0030288.jpg
+HAM_0005965,ISIC_0029858,nv,follow_up,40.0,female,abdomen,ISIC_0029858.jpg
+HAM_0003190,ISIC_0030571,nv,follow_up,55.0,female,trunk,ISIC_0030571.jpg
+HAM_0001719,ISIC_0031090,vasc,histo,55.0,female,upper extremity,ISIC_0031090.jpg
+HAM_0002699,ISIC_0029827,akiec,histo,60.0,male,back,ISIC_0029827.jpg
+HAM_0001824,ISIC_0033213,nv,histo,55.0,male,lower extremity,ISIC_0033213.jpg
+HAM_0006972,ISIC_0031832,nv,histo,75.0,male,back,ISIC_0031832.jpg
+HAM_0002313,ISIC_0025530,bcc,histo,80.0,female,foot,ISIC_0025530.jpg
+HAM_0006143,ISIC_0032168,bkl,histo,60.0,female,upper extremity,ISIC_0032168.jpg
+HAM_0004677,ISIC_0027680,bkl,histo,80.0,male,back,ISIC_0027680.jpg
+HAM_0003910,ISIC_0026194,akiec,histo,30.0,male,face,ISIC_0026194.jpg
+HAM_0006215,ISIC_0027321,nv,follow_up,55.0,female,upper extremity,ISIC_0027321.jpg
+HAM_0001315,ISIC_0031628,nv,follow_up,75.0,male,lower extremity,ISIC_0031628.jpg
+HAM_0001088,ISIC_0032078,nv,histo,45.0,female,upper extremity,ISIC_0032078.jpg
+HAM_0003239,ISIC_0024533,nv,follow_up,45.0,male,hand,ISIC_0024533.jpg
+HAM_0002654,ISIC_0025698,nv,follow_up,40.0,female,trunk,ISIC_0025698.jpg
+HAM_0003130,ISIC_0033574,nv,histo,65.0,female,abdomen,ISIC_0033574.jpg
+HAM_0002463,ISIC_0029052,df,consensus,75.0,female,lower extremity,ISIC_0029052.jpg
+HAM_0006422,ISIC_0030368,nv,follow_up,45.0,male,lower extremity,ISIC_0030368.jpg
+HAM_0004423,ISIC_0030318,bkl,histo,65.0,female,upper extremity,ISIC_0030318.jpg
+HAM_0001566,ISIC_0031346,vasc,consensus,70.0,female,face,ISIC_0031346.jpg
+HAM_0004349,ISIC_0033896,nv,consensus,40.0,female,unknown,ISIC_0033896.jpg
+HAM_0000833,ISIC_0031937,bkl,histo,40.0,male,face,ISIC_0031937.jpg
+HAM_0002890,ISIC_0033289,nv,histo,50.0,male,upper extremity,ISIC_0033289.jpg
+HAM_0006458,ISIC_0027578,nv,histo,80.0,male,back,ISIC_0027578.jpg
+HAM_0004156,ISIC_0025863,nv,histo,65.0,female,lower extremity,ISIC_0025863.jpg
+HAM_0002519,ISIC_0033109,nv,histo,45.0,female,abdomen,ISIC_0033109.jpg
+HAM_0002544,ISIC_0029711,nv,follow_up,45.0,female,trunk,ISIC_0029711.jpg
+HAM_0000004,ISIC_0024645,nv,follow_up,40.0,female,back,ISIC_0024645.jpg
+HAM_0000508,ISIC_0027495,nv,histo,75.0,male,chest,ISIC_0027495.jpg
+HAM_0001125,ISIC_0031304,nv,histo,60.0,male,chest,ISIC_0031304.jpg
+HAM_0002824,ISIC_0025987,mel,histo,25.0,female,lower extremity,ISIC_0025987.jpg
+HAM_0002548,ISIC_0028656,bkl,histo,50.0,female,lower extremity,ISIC_0028656.jpg
+HAM_0004561,ISIC_0024775,nv,follow_up,50.0,female,back,ISIC_0024775.jpg
+HAM_0003789,ISIC_0031277,bkl,confocal,55.0,female,face,ISIC_0031277.jpg
+HAM_0002571,ISIC_0025881,nv,consensus,70.0,male,foot,ISIC_0025881.jpg
+HAM_0004766,ISIC_0030462,nv,histo,40.0,male,trunk,ISIC_0030462.jpg
+HAM_0002303,ISIC_0032024,bkl,histo,65.0,female,upper extremity,ISIC_0032024.jpg
+HAM_0003253,ISIC_0028998,nv,histo,35.0,male,back,ISIC_0028998.jpg
+HAM_0002959,ISIC_0027093,bcc,histo,65.0,female,face,ISIC_0027093.jpg
+HAM_0000072,ISIC_0028461,nv,histo,60.0,female,lower extremity,ISIC_0028461.jpg
+HAM_0000250,ISIC_0026838,nv,follow_up,40.0,female,upper extremity,ISIC_0026838.jpg
+HAM_0007444,ISIC_0033989,nv,histo,50.0,female,lower extremity,ISIC_0033989.jpg
+HAM_0001576,ISIC_0033705,akiec,histo,60.0,male,face,ISIC_0033705.jpg
+HAM_0003342,ISIC_0027726,nv,follow_up,60.0,male,upper extremity,ISIC_0027726.jpg
+HAM_0003250,ISIC_0031997,nv,follow_up,50.0,female,lower extremity,ISIC_0031997.jpg
+HAM_0004164,ISIC_0031203,mel,histo,80.0,male,lower extremity,ISIC_0031203.jpg
+HAM_0005563,ISIC_0029784,nv,follow_up,50.0,male,abdomen,ISIC_0029784.jpg
+HAM_0004339,ISIC_0026332,nv,follow_up,75.0,male,lower extremity,ISIC_0026332.jpg
+HAM_0006347,ISIC_0027444,nv,histo,80.0,female,lower extremity,ISIC_0027444.jpg
+HAM_0000321,ISIC_0033183,mel,histo,70.0,male,back,ISIC_0033183.jpg
+HAM_0001031,ISIC_0031163,nv,histo,40.0,male,trunk,ISIC_0031163.jpg
+HAM_0001358,ISIC_0033674,nv,histo,50.0,female,back,ISIC_0033674.jpg
+HAM_0005177,ISIC_0029423,nv,follow_up,40.0,female,lower extremity,ISIC_0029423.jpg
+HAM_0005070,ISIC_0030863,nv,follow_up,55.0,female,trunk,ISIC_0030863.jpg
+HAM_0006023,ISIC_0025002,nv,follow_up,35.0,male,trunk,ISIC_0025002.jpg
+HAM_0004520,ISIC_0027259,nv,follow_up,60.0,male,trunk,ISIC_0027259.jpg
+HAM_0001809,ISIC_0029897,bkl,histo,80.0,female,unknown,ISIC_0029897.jpg
+HAM_0003260,ISIC_0029345,bkl,consensus,80.0,male,back,ISIC_0029345.jpg
+HAM_0007329,ISIC_0026583,nv,follow_up,50.0,male,lower extremity,ISIC_0026583.jpg
+HAM_0004879,ISIC_0032419,nv,follow_up,45.0,female,trunk,ISIC_0032419.jpg
+HAM_0002652,ISIC_0024934,nv,histo,25.0,male,lower extremity,ISIC_0024934.jpg
+HAM_0002161,ISIC_0025392,bkl,consensus,45.0,female,abdomen,ISIC_0025392.jpg
+HAM_0003789,ISIC_0029505,bkl,confocal,55.0,female,face,ISIC_0029505.jpg
+HAM_0000642,ISIC_0026520,nv,follow_up,45.0,female,lower extremity,ISIC_0026520.jpg
+HAM_0003303,ISIC_0030980,nv,histo,20.0,male,back,ISIC_0030980.jpg
+HAM_0002693,ISIC_0031550,mel,histo,80.0,female,chest,ISIC_0031550.jpg
+HAM_0000439,ISIC_0034307,nv,histo,65.0,male,back,ISIC_0034307.jpg
+HAM_0006139,ISIC_0025349,nv,follow_up,50.0,male,trunk,ISIC_0025349.jpg
+HAM_0006162,ISIC_0027245,nv,follow_up,55.0,male,back,ISIC_0027245.jpg
+HAM_0004829,ISIC_0032595,nv,histo,45.0,female,lower extremity,ISIC_0032595.jpg
+HAM_0007573,ISIC_0029420,bkl,histo,35.0,male,back,ISIC_0029420.jpg
+HAM_0001757,ISIC_0025049,nv,histo,65.0,male,lower extremity,ISIC_0025049.jpg
+HAM_0006605,ISIC_0027645,nv,histo,50.0,female,neck,ISIC_0027645.jpg
+HAM_0000434,ISIC_0031635,nv,follow_up,45.0,female,trunk,ISIC_0031635.jpg
+HAM_0005824,ISIC_0029873,nv,follow_up,45.0,male,upper extremity,ISIC_0029873.jpg
+HAM_0001337,ISIC_0032455,akiec,histo,80.0,male,upper extremity,ISIC_0032455.jpg
+HAM_0000593,ISIC_0024679,mel,histo,50.0,male,back,ISIC_0024679.jpg
+HAM_0003073,ISIC_0033444,mel,histo,50.0,male,abdomen,ISIC_0033444.jpg
+HAM_0003951,ISIC_0024317,nv,histo,35.0,female,abdomen,ISIC_0024317.jpg
+HAM_0001963,ISIC_0025721,nv,follow_up,35.0,male,lower extremity,ISIC_0025721.jpg
+HAM_0000054,ISIC_0025795,nv,histo,35.0,female,back,ISIC_0025795.jpg
+HAM_0004226,ISIC_0032760,nv,histo,25.0,female,trunk,ISIC_0032760.jpg
+HAM_0002555,ISIC_0032398,nv,follow_up,55.0,male,trunk,ISIC_0032398.jpg
+HAM_0005303,ISIC_0032522,mel,histo,70.0,male,scalp,ISIC_0032522.jpg
+HAM_0004518,ISIC_0024578,nv,histo,35.0,female,upper extremity,ISIC_0024578.jpg
+HAM_0003946,ISIC_0026991,nv,histo,45.0,female,foot,ISIC_0026991.jpg
+HAM_0007070,ISIC_0032192,mel,histo,80.0,male,lower extremity,ISIC_0032192.jpg
+HAM_0000832,ISIC_0028763,akiec,histo,85.0,male,upper extremity,ISIC_0028763.jpg
+HAM_0003511,ISIC_0024321,nv,follow_up,35.0,male,lower extremity,ISIC_0024321.jpg
+HAM_0005150,ISIC_0028161,nv,follow_up,45.0,female,lower extremity,ISIC_0028161.jpg
+HAM_0005573,ISIC_0033411,nv,histo,45.0,female,trunk,ISIC_0033411.jpg
+HAM_0005780,ISIC_0024625,nv,follow_up,40.0,female,trunk,ISIC_0024625.jpg
+HAM_0004489,ISIC_0031229,nv,follow_up,45.0,female,back,ISIC_0031229.jpg
+HAM_0005389,ISIC_0029533,akiec,histo,70.0,male,lower extremity,ISIC_0029533.jpg
+HAM_0003123,ISIC_0028232,akiec,histo,60.0,male,face,ISIC_0028232.jpg
+HAM_0004662,ISIC_0024331,bcc,histo,65.0,male,lower extremity,ISIC_0024331.jpg
+HAM_0005762,ISIC_0026216,nv,histo,65.0,female,lower extremity,ISIC_0026216.jpg
+HAM_0004950,ISIC_0031878,nv,follow_up,70.0,male,trunk,ISIC_0031878.jpg
+HAM_0002882,ISIC_0026014,akiec,histo,85.0,male,lower extremity,ISIC_0026014.jpg
+HAM_0004935,ISIC_0031178,nv,histo,20.0,male,back,ISIC_0031178.jpg
+HAM_0004997,ISIC_0027305,nv,histo,35.0,male,back,ISIC_0027305.jpg
+HAM_0004511,ISIC_0024590,bcc,histo,80.0,male,back,ISIC_0024590.jpg
+HAM_0001679,ISIC_0027783,nv,histo,50.0,female,abdomen,ISIC_0027783.jpg
+HAM_0005463,ISIC_0028411,bkl,consensus,45.0,male,back,ISIC_0028411.jpg
+HAM_0000278,ISIC_0024484,nv,follow_up,55.0,male,abdomen,ISIC_0024484.jpg
+HAM_0002678,ISIC_0030739,nv,follow_up,30.0,female,trunk,ISIC_0030739.jpg
+HAM_0007356,ISIC_0025869,nv,histo,60.0,male,upper extremity,ISIC_0025869.jpg
+HAM_0001244,ISIC_0030530,nv,follow_up,45.0,female,lower extremity,ISIC_0030530.jpg
+HAM_0006764,ISIC_0024647,mel,histo,85.0,female,lower extremity,ISIC_0024647.jpg
+HAM_0007515,ISIC_0025333,nv,follow_up,50.0,female,abdomen,ISIC_0025333.jpg
+HAM_0003186,ISIC_0027297,bcc,histo,70.0,male,face,ISIC_0027297.jpg
+HAM_0002615,ISIC_0033456,akiec,histo,70.0,male,scalp,ISIC_0033456.jpg
+HAM_0002722,ISIC_0027991,bkl,histo,55.0,male,back,ISIC_0027991.jpg
+HAM_0003246,ISIC_0029018,nv,histo,0.0,male,ear,ISIC_0029018.jpg
+HAM_0005484,ISIC_0032443,nv,histo,35.0,male,abdomen,ISIC_0032443.jpg
+HAM_0004543,ISIC_0032170,bkl,consensus,0.0,female,back,ISIC_0032170.jpg
+HAM_0001905,ISIC_0033116,nv,histo,45.0,male,abdomen,ISIC_0033116.jpg
+HAM_0007087,ISIC_0031425,nv,follow_up,40.0,female,abdomen,ISIC_0031425.jpg
+HAM_0006488,ISIC_0031066,nv,follow_up,60.0,male,upper extremity,ISIC_0031066.jpg
+HAM_0000485,ISIC_0024959,nv,histo,45.0,male,chest,ISIC_0024959.jpg
+HAM_0003242,ISIC_0031242,nv,follow_up,40.0,female,lower extremity,ISIC_0031242.jpg
+HAM_0000136,ISIC_0031915,mel,histo,60.0,male,back,ISIC_0031915.jpg
+HAM_0003561,ISIC_0034154,nv,consensus,,unknown,unknown,ISIC_0034154.jpg
+HAM_0002198,ISIC_0026722,nv,histo,75.0,male,lower extremity,ISIC_0026722.jpg
+HAM_0007314,ISIC_0031152,nv,follow_up,40.0,female,trunk,ISIC_0031152.jpg
+HAM_0006587,ISIC_0025780,akiec,histo,70.0,male,face,ISIC_0025780.jpg
+HAM_0000492,ISIC_0028445,mel,histo,75.0,male,abdomen,ISIC_0028445.jpg
+HAM_0005052,ISIC_0033786,nv,histo,35.0,male,lower extremity,ISIC_0033786.jpg
+HAM_0003094,ISIC_0029647,bcc,histo,75.0,male,upper extremity,ISIC_0029647.jpg
+HAM_0002521,ISIC_0027828,bkl,histo,40.0,male,upper extremity,ISIC_0027828.jpg
+HAM_0003994,ISIC_0026648,nv,follow_up,55.0,female,lower extremity,ISIC_0026648.jpg
+HAM_0003016,ISIC_0027097,nv,histo,85.0,male,back,ISIC_0027097.jpg
+HAM_0003252,ISIC_0029977,nv,follow_up,45.0,female,lower extremity,ISIC_0029977.jpg
+HAM_0004575,ISIC_0024789,nv,histo,50.0,female,ear,ISIC_0024789.jpg
+HAM_0006522,ISIC_0026369,mel,histo,30.0,female,lower extremity,ISIC_0026369.jpg
+HAM_0005685,ISIC_0031490,nv,follow_up,55.0,female,unknown,ISIC_0031490.jpg
+HAM_0007349,ISIC_0027184,akiec,histo,60.0,male,back,ISIC_0027184.jpg
+HAM_0003933,ISIC_0029854,nv,histo,55.0,female,upper extremity,ISIC_0029854.jpg
+HAM_0005257,ISIC_0033751,nv,consensus,,unknown,unknown,ISIC_0033751.jpg
+HAM_0006433,ISIC_0029370,mel,histo,85.0,female,upper extremity,ISIC_0029370.jpg
+HAM_0005992,ISIC_0032597,mel,histo,25.0,female,back,ISIC_0032597.jpg
+HAM_0002728,ISIC_0026570,nv,follow_up,70.0,female,lower extremity,ISIC_0026570.jpg
+HAM_0006303,ISIC_0030464,nv,histo,55.0,male,abdomen,ISIC_0030464.jpg
+HAM_0004654,ISIC_0027130,mel,histo,70.0,male,chest,ISIC_0027130.jpg
+HAM_0003136,ISIC_0026645,akiec,histo,65.0,male,back,ISIC_0026645.jpg
+HAM_0001959,ISIC_0027600,nv,follow_up,45.0,female,lower extremity,ISIC_0027600.jpg
+HAM_0004518,ISIC_0031960,nv,histo,35.0,female,upper extremity,ISIC_0031960.jpg
+HAM_0000622,ISIC_0030161,nv,follow_up,35.0,female,back,ISIC_0030161.jpg
+HAM_0002930,ISIC_0026994,nv,follow_up,45.0,female,trunk,ISIC_0026994.jpg
+HAM_0001030,ISIC_0027363,nv,follow_up,30.0,female,upper extremity,ISIC_0027363.jpg
+HAM_0003771,ISIC_0025807,vasc,histo,50.0,female,hand,ISIC_0025807.jpg
+HAM_0002876,ISIC_0034098,nv,consensus,25.0,male,abdomen,ISIC_0034098.jpg
+HAM_0000970,ISIC_0033244,nv,histo,45.0,male,face,ISIC_0033244.jpg
+HAM_0001529,ISIC_0025710,bkl,consensus,70.0,female,face,ISIC_0025710.jpg
+HAM_0006214,ISIC_0031189,mel,histo,60.0,male,upper extremity,ISIC_0031189.jpg
+HAM_0004109,ISIC_0033773,mel,histo,70.0,male,back,ISIC_0033773.jpg
+HAM_0001586,ISIC_0030256,nv,follow_up,50.0,female,lower extremity,ISIC_0030256.jpg
+HAM_0000801,ISIC_0025619,nv,histo,20.0,female,back,ISIC_0025619.jpg
+HAM_0000706,ISIC_0032918,mel,histo,50.0,male,face,ISIC_0032918.jpg
+HAM_0002789,ISIC_0030578,nv,follow_up,50.0,male,back,ISIC_0030578.jpg
+HAM_0007245,ISIC_0032870,mel,histo,85.0,male,upper extremity,ISIC_0032870.jpg
+HAM_0006560,ISIC_0028063,akiec,histo,50.0,male,face,ISIC_0028063.jpg
+HAM_0004381,ISIC_0027426,nv,follow_up,45.0,female,abdomen,ISIC_0027426.jpg
+HAM_0005904,ISIC_0024956,nv,follow_up,60.0,male,trunk,ISIC_0024956.jpg
+HAM_0007217,ISIC_0024844,nv,follow_up,60.0,male,back,ISIC_0024844.jpg
+HAM_0006757,ISIC_0024497,nv,histo,55.0,male,lower extremity,ISIC_0024497.jpg
+HAM_0004650,ISIC_0028149,nv,follow_up,35.0,female,lower extremity,ISIC_0028149.jpg
+HAM_0005126,ISIC_0028822,bkl,confocal,65.0,male,neck,ISIC_0028822.jpg
+HAM_0002160,ISIC_0028712,nv,follow_up,65.0,female,trunk,ISIC_0028712.jpg
+HAM_0003451,ISIC_0027098,nv,histo,70.0,male,back,ISIC_0027098.jpg
+HAM_0000156,ISIC_0025643,nv,follow_up,45.0,female,abdomen,ISIC_0025643.jpg
+HAM_0002002,ISIC_0024486,nv,follow_up,50.0,male,upper extremity,ISIC_0024486.jpg
+HAM_0007003,ISIC_0032363,nv,histo,20.0,female,lower extremity,ISIC_0032363.jpg
+HAM_0005513,ISIC_0033255,nv,histo,5.0,female,back,ISIC_0033255.jpg
+HAM_0001717,ISIC_0028700,nv,follow_up,70.0,male,abdomen,ISIC_0028700.jpg
+HAM_0000006,ISIC_0032583,mel,histo,70.0,male,back,ISIC_0032583.jpg
+HAM_0003345,ISIC_0032165,nv,histo,70.0,male,chest,ISIC_0032165.jpg
+HAM_0003226,ISIC_0029225,nv,follow_up,55.0,male,trunk,ISIC_0029225.jpg
+HAM_0003408,ISIC_0031942,nv,histo,65.0,male,back,ISIC_0031942.jpg
+HAM_0000579,ISIC_0034112,nv,histo,30.0,female,upper extremity,ISIC_0034112.jpg
+HAM_0004675,ISIC_0031411,nv,histo,55.0,female,lower extremity,ISIC_0031411.jpg
+HAM_0003233,ISIC_0031571,nv,follow_up,40.0,female,trunk,ISIC_0031571.jpg
+HAM_0006727,ISIC_0030197,bcc,histo,75.0,male,back,ISIC_0030197.jpg
+HAM_0002888,ISIC_0029079,nv,histo,50.0,male,trunk,ISIC_0029079.jpg
+HAM_0007426,ISIC_0027034,nv,histo,15.0,female,foot,ISIC_0027034.jpg
+HAM_0003899,ISIC_0029991,bkl,histo,75.0,male,back,ISIC_0029991.jpg
+HAM_0003225,ISIC_0033670,mel,histo,65.0,male,neck,ISIC_0033670.jpg
+HAM_0001198,ISIC_0025441,nv,follow_up,40.0,female,trunk,ISIC_0025441.jpg
+HAM_0002187,ISIC_0031308,nv,histo,25.0,female,lower extremity,ISIC_0031308.jpg
+HAM_0002545,ISIC_0029149,nv,follow_up,45.0,female,lower extremity,ISIC_0029149.jpg
+HAM_0004307,ISIC_0031714,nv,follow_up,70.0,male,face,ISIC_0031714.jpg
+HAM_0007317,ISIC_0030008,nv,histo,30.0,male,back,ISIC_0030008.jpg
+HAM_0004443,ISIC_0031131,nv,histo,75.0,male,face,ISIC_0031131.jpg
+HAM_0007287,ISIC_0027413,nv,follow_up,50.0,female,trunk,ISIC_0027413.jpg
+HAM_0007074,ISIC_0030646,nv,follow_up,45.0,female,lower extremity,ISIC_0030646.jpg
+HAM_0004936,ISIC_0029705,mel,histo,80.0,male,chest,ISIC_0029705.jpg
+HAM_0007344,ISIC_0029461,nv,follow_up,45.0,male,foot,ISIC_0029461.jpg
+HAM_0001255,ISIC_0030948,nv,follow_up,50.0,female,trunk,ISIC_0030948.jpg
+HAM_0001112,ISIC_0024359,nv,follow_up,40.0,male,back,ISIC_0024359.jpg
+HAM_0005758,ISIC_0033286,mel,histo,85.0,male,chest,ISIC_0033286.jpg
+HAM_0003649,ISIC_0033153,nv,histo,45.0,unknown,abdomen,ISIC_0033153.jpg
+HAM_0002025,ISIC_0025169,nv,histo,5.0,male,scalp,ISIC_0025169.jpg
+HAM_0002364,ISIC_0025446,nv,consensus,5.0,female,hand,ISIC_0025446.jpg
+HAM_0001982,ISIC_0029012,bkl,consensus,45.0,male,chest,ISIC_0029012.jpg
+HAM_0001062,ISIC_0027710,bkl,consensus,50.0,male,trunk,ISIC_0027710.jpg
+HAM_0001928,ISIC_0033287,mel,histo,55.0,male,chest,ISIC_0033287.jpg
+HAM_0000823,ISIC_0033575,bcc,histo,75.0,female,face,ISIC_0033575.jpg
+HAM_0005162,ISIC_0025568,nv,histo,50.0,female,back,ISIC_0025568.jpg
+HAM_0001574,ISIC_0031859,nv,follow_up,75.0,male,lower extremity,ISIC_0031859.jpg
+HAM_0001208,ISIC_0026047,nv,follow_up,45.0,female,lower extremity,ISIC_0026047.jpg
+HAM_0000240,ISIC_0028552,nv,follow_up,60.0,male,trunk,ISIC_0028552.jpg
+HAM_0002906,ISIC_0026604,mel,histo,70.0,male,ear,ISIC_0026604.jpg
+HAM_0003763,ISIC_0029709,nv,follow_up,60.0,male,trunk,ISIC_0029709.jpg
+HAM_0000523,ISIC_0025978,nv,histo,30.0,female,back,ISIC_0025978.jpg
+HAM_0006866,ISIC_0030713,nv,follow_up,65.0,female,upper extremity,ISIC_0030713.jpg
+HAM_0006311,ISIC_0024392,nv,follow_up,65.0,female,lower extremity,ISIC_0024392.jpg
+HAM_0003820,ISIC_0029109,nv,histo,20.0,female,back,ISIC_0029109.jpg
+HAM_0001107,ISIC_0027644,nv,histo,40.0,male,upper extremity,ISIC_0027644.jpg
+HAM_0002802,ISIC_0029717,nv,follow_up,45.0,female,abdomen,ISIC_0029717.jpg
+HAM_0000001,ISIC_0027859,bkl,histo,70.0,female,face,ISIC_0027859.jpg
+HAM_0000060,ISIC_0031953,mel,histo,55.0,male,abdomen,ISIC_0031953.jpg
+HAM_0003821,ISIC_0026588,nv,histo,60.0,male,back,ISIC_0026588.jpg
+HAM_0004195,ISIC_0033383,nv,consensus,40.0,female,unknown,ISIC_0033383.jpg
+HAM_0005993,ISIC_0026441,bkl,consensus,80.0,male,lower extremity,ISIC_0026441.jpg
+HAM_0002669,ISIC_0031994,nv,follow_up,35.0,male,upper extremity,ISIC_0031994.jpg
+HAM_0005005,ISIC_0031920,nv,follow_up,50.0,male,lower extremity,ISIC_0031920.jpg
+HAM_0002955,ISIC_0029212,mel,histo,75.0,female,lower extremity,ISIC_0029212.jpg
+HAM_0007289,ISIC_0031263,bcc,histo,80.0,male,upper extremity,ISIC_0031263.jpg
+HAM_0003848,ISIC_0032096,nv,histo,55.0,female,abdomen,ISIC_0032096.jpg
+HAM_0004501,ISIC_0028856,bkl,histo,65.0,male,back,ISIC_0028856.jpg
+HAM_0001362,ISIC_0025838,bkl,histo,75.0,male,chest,ISIC_0025838.jpg
+HAM_0004012,ISIC_0030803,akiec,histo,65.0,female,face,ISIC_0030803.jpg
+HAM_0005925,ISIC_0027036,nv,histo,85.0,female,upper extremity,ISIC_0027036.jpg
+HAM_0004075,ISIC_0030276,bkl,histo,60.0,male,face,ISIC_0030276.jpg
+HAM_0006207,ISIC_0030034,mel,histo,50.0,female,back,ISIC_0030034.jpg
+HAM_0006232,ISIC_0033043,nv,consensus,60.0,male,unknown,ISIC_0033043.jpg
+HAM_0000151,ISIC_0029350,nv,follow_up,35.0,female,abdomen,ISIC_0029350.jpg
+HAM_0003964,ISIC_0029111,nv,follow_up,45.0,female,back,ISIC_0029111.jpg
+HAM_0001626,ISIC_0029124,nv,follow_up,50.0,male,foot,ISIC_0029124.jpg
+HAM_0005711,ISIC_0033779,mel,histo,35.0,male,back,ISIC_0033779.jpg
+HAM_0006909,ISIC_0031777,nv,follow_up,45.0,female,lower extremity,ISIC_0031777.jpg
+HAM_0001317,ISIC_0027995,nv,follow_up,45.0,male,back,ISIC_0027995.jpg
+HAM_0005031,ISIC_0025109,nv,follow_up,65.0,male,abdomen,ISIC_0025109.jpg
+HAM_0003826,ISIC_0027229,bcc,histo,70.0,male,chest,ISIC_0027229.jpg
+HAM_0003019,ISIC_0032001,nv,follow_up,30.0,female,lower extremity,ISIC_0032001.jpg
+HAM_0000612,ISIC_0026968,bcc,histo,75.0,female,neck,ISIC_0026968.jpg
+HAM_0004158,ISIC_0028229,bkl,histo,70.0,female,face,ISIC_0028229.jpg
+HAM_0005957,ISIC_0030727,nv,follow_up,50.0,female,trunk,ISIC_0030727.jpg
+HAM_0001069,ISIC_0028898,mel,histo,60.0,female,lower extremity,ISIC_0028898.jpg
+HAM_0004476,ISIC_0030417,mel,histo,70.0,male,face,ISIC_0030417.jpg
+HAM_0002042,ISIC_0028294,bkl,confocal,75.0,female,face,ISIC_0028294.jpg
+HAM_0000993,ISIC_0032696,bcc,histo,70.0,male,back,ISIC_0032696.jpg
+HAM_0004567,ISIC_0027372,nv,follow_up,70.0,male,trunk,ISIC_0027372.jpg
+HAM_0003480,ISIC_0031996,vasc,consensus,70.0,female,lower extremity,ISIC_0031996.jpg
+HAM_0000239,ISIC_0032854,akiec,histo,80.0,male,face,ISIC_0032854.jpg
+HAM_0007391,ISIC_0031926,nv,follow_up,55.0,female,trunk,ISIC_0031926.jpg
+HAM_0005831,ISIC_0026418,nv,follow_up,50.0,female,trunk,ISIC_0026418.jpg
+HAM_0006550,ISIC_0033007,nv,histo,50.0,female,lower extremity,ISIC_0033007.jpg
+HAM_0000889,ISIC_0025936,nv,histo,30.0,female,lower extremity,ISIC_0025936.jpg
+HAM_0005206,ISIC_0032521,nv,histo,50.0,male,lower extremity,ISIC_0032521.jpg
+HAM_0006372,ISIC_0032820,nv,histo,35.0,male,back,ISIC_0032820.jpg
+HAM_0000236,ISIC_0024592,bkl,histo,40.0,female,abdomen,ISIC_0024592.jpg
+HAM_0004773,ISIC_0034148,nv,histo,25.0,female,chest,ISIC_0034148.jpg
+HAM_0002489,ISIC_0031629,nv,histo,45.0,female,hand,ISIC_0031629.jpg
+HAM_0003782,ISIC_0031410,mel,histo,35.0,female,abdomen,ISIC_0031410.jpg
+HAM_0006147,ISIC_0032641,nv,histo,45.0,male,abdomen,ISIC_0032641.jpg
+HAM_0005132,ISIC_0025209,bkl,histo,70.0,female,back,ISIC_0025209.jpg
+HAM_0007584,ISIC_0025139,nv,follow_up,35.0,female,trunk,ISIC_0025139.jpg
+HAM_0000659,ISIC_0030088,bkl,consensus,75.0,male,trunk,ISIC_0030088.jpg
+HAM_0003155,ISIC_0028247,nv,histo,25.0,male,upper extremity,ISIC_0028247.jpg
+HAM_0002843,ISIC_0031855,nv,follow_up,40.0,male,hand,ISIC_0031855.jpg
+HAM_0006072,ISIC_0027168,nv,follow_up,30.0,male,back,ISIC_0027168.jpg
+HAM_0001497,ISIC_0026608,nv,histo,50.0,male,upper extremity,ISIC_0026608.jpg
+HAM_0006088,ISIC_0028760,mel,histo,30.0,female,abdomen,ISIC_0028760.jpg
+HAM_0002390,ISIC_0029439,vasc,consensus,50.0,male,abdomen,ISIC_0029439.jpg
+HAM_0003421,ISIC_0034094,mel,histo,55.0,female,upper extremity,ISIC_0034094.jpg
+HAM_0004784,ISIC_0029512,mel,histo,55.0,female,foot,ISIC_0029512.jpg
+HAM_0004114,ISIC_0026844,bkl,histo,75.0,male,back,ISIC_0026844.jpg
+HAM_0006439,ISIC_0025621,nv,histo,30.0,female,neck,ISIC_0025621.jpg
+HAM_0000547,ISIC_0032546,nv,histo,55.0,male,back,ISIC_0032546.jpg
+HAM_0005512,ISIC_0025194,nv,follow_up,35.0,female,abdomen,ISIC_0025194.jpg
+HAM_0005505,ISIC_0024450,akiec,histo,50.0,male,upper extremity,ISIC_0024450.jpg
+HAM_0000843,ISIC_0029260,bkl,histo,70.0,male,face,ISIC_0029260.jpg
+HAM_0004753,ISIC_0031884,nv,follow_up,50.0,female,back,ISIC_0031884.jpg
+HAM_0004254,ISIC_0027030,mel,histo,65.0,female,lower extremity,ISIC_0027030.jpg
+HAM_0004372,ISIC_0026964,nv,histo,65.0,male,scalp,ISIC_0026964.jpg
+HAM_0004464,ISIC_0025720,nv,follow_up,40.0,male,lower extremity,ISIC_0025720.jpg
+HAM_0004043,ISIC_0033926,nv,histo,65.0,female,back,ISIC_0033926.jpg
+HAM_0006267,ISIC_0031200,bkl,histo,50.0,female,back,ISIC_0031200.jpg
+HAM_0006043,ISIC_0027782,nv,follow_up,50.0,male,abdomen,ISIC_0027782.jpg
+HAM_0004600,ISIC_0028464,nv,histo,45.0,male,back,ISIC_0028464.jpg
+HAM_0002833,ISIC_0030963,nv,consensus,5.0,male,trunk,ISIC_0030963.jpg
+HAM_0001466,ISIC_0027850,bkl,histo,75.0,male,ear,ISIC_0027850.jpg
+HAM_0001478,ISIC_0031689,nv,follow_up,50.0,male,abdomen,ISIC_0031689.jpg
+HAM_0004659,ISIC_0027993,nv,follow_up,60.0,female,abdomen,ISIC_0027993.jpg
+HAM_0000349,ISIC_0033005,df,consensus,45.0,female,lower extremity,ISIC_0033005.jpg
+HAM_0006425,ISIC_0028530,nv,follow_up,40.0,female,abdomen,ISIC_0028530.jpg
+HAM_0005347,ISIC_0027265,nv,consensus,55.0,female,chest,ISIC_0027265.jpg
+HAM_0004961,ISIC_0025705,nv,follow_up,55.0,female,back,ISIC_0025705.jpg
+HAM_0005244,ISIC_0030473,nv,histo,60.0,male,abdomen,ISIC_0030473.jpg
+HAM_0006363,ISIC_0024936,nv,histo,25.0,male,abdomen,ISIC_0024936.jpg
+HAM_0006872,ISIC_0024345,bcc,histo,85.0,male,back,ISIC_0024345.jpg
+HAM_0005000,ISIC_0031312,nv,follow_up,50.0,male,back,ISIC_0031312.jpg
+HAM_0005047,ISIC_0029105,nv,follow_up,45.0,female,face,ISIC_0029105.jpg
+HAM_0002205,ISIC_0026217,nv,histo,35.0,male,back,ISIC_0026217.jpg
+HAM_0000609,ISIC_0025778,nv,histo,75.0,female,upper extremity,ISIC_0025778.jpg
+HAM_0007254,ISIC_0027541,nv,follow_up,50.0,female,lower extremity,ISIC_0027541.jpg
+HAM_0006981,ISIC_0029451,nv,follow_up,45.0,female,foot,ISIC_0029451.jpg
+HAM_0006692,ISIC_0029630,mel,histo,80.0,male,scalp,ISIC_0029630.jpg
+HAM_0000441,ISIC_0030316,bkl,consensus,80.0,male,face,ISIC_0030316.jpg
+HAM_0001214,ISIC_0025439,mel,histo,55.0,male,chest,ISIC_0025439.jpg
+HAM_0000928,ISIC_0026777,nv,histo,45.0,female,abdomen,ISIC_0026777.jpg
+HAM_0007619,ISIC_0026948,nv,follow_up,45.0,female,back,ISIC_0026948.jpg
+HAM_0003424,ISIC_0034310,nv,histo,45.0,male,back,ISIC_0034310.jpg
+HAM_0005300,ISIC_0033755,nv,histo,35.0,female,lower extremity,ISIC_0033755.jpg
+HAM_0000520,ISIC_0026415,nv,follow_up,5.0,male,upper extremity,ISIC_0026415.jpg
+HAM_0005783,ISIC_0029271,mel,histo,60.0,female,upper extremity,ISIC_0029271.jpg
+HAM_0006671,ISIC_0027843,nv,follow_up,60.0,male,lower extremity,ISIC_0027843.jpg
+HAM_0003532,ISIC_0026517,nv,follow_up,65.0,female,back,ISIC_0026517.jpg
+HAM_0002713,ISIC_0026695,nv,follow_up,55.0,male,abdomen,ISIC_0026695.jpg
+HAM_0007051,ISIC_0025668,df,histo,65.0,male,upper extremity,ISIC_0025668.jpg
+HAM_0000896,ISIC_0026560,nv,histo,45.0,female,lower extremity,ISIC_0026560.jpg
+HAM_0002592,ISIC_0029311,bkl,histo,60.0,female,lower extremity,ISIC_0029311.jpg
+HAM_0005275,ISIC_0028749,bkl,histo,65.0,male,face,ISIC_0028749.jpg
+HAM_0001899,ISIC_0031549,nv,follow_up,45.0,female,upper extremity,ISIC_0031549.jpg
+HAM_0001940,ISIC_0028502,nv,follow_up,45.0,female,abdomen,ISIC_0028502.jpg
+HAM_0000939,ISIC_0028620,nv,follow_up,35.0,female,trunk,ISIC_0028620.jpg
+HAM_0004149,ISIC_0033994,nv,histo,45.0,female,foot,ISIC_0033994.jpg
+HAM_0007415,ISIC_0032541,nv,histo,35.0,female,lower extremity,ISIC_0032541.jpg
+HAM_0006341,ISIC_0024681,nv,follow_up,35.0,female,trunk,ISIC_0024681.jpg
+HAM_0002857,ISIC_0024528,nv,follow_up,25.0,female,upper extremity,ISIC_0024528.jpg
+HAM_0005276,ISIC_0027008,df,histo,75.0,male,back,ISIC_0027008.jpg
+HAM_0006255,ISIC_0026548,nv,follow_up,65.0,male,lower extremity,ISIC_0026548.jpg
+HAM_0005893,ISIC_0033432,mel,histo,55.0,male,trunk,ISIC_0033432.jpg
+HAM_0005153,ISIC_0030847,nv,histo,65.0,male,lower extremity,ISIC_0030847.jpg
+HAM_0003514,ISIC_0030369,bkl,confocal,70.0,male,face,ISIC_0030369.jpg
+HAM_0000804,ISIC_0029863,nv,follow_up,50.0,male,trunk,ISIC_0029863.jpg
+HAM_0006132,ISIC_0027732,nv,follow_up,45.0,female,back,ISIC_0027732.jpg
+HAM_0005566,ISIC_0033266,nv,histo,70.0,male,chest,ISIC_0033266.jpg
+HAM_0006891,ISIC_0031367,nv,follow_up,50.0,male,trunk,ISIC_0031367.jpg
+HAM_0000099,ISIC_0027769,mel,histo,70.0,male,unknown,ISIC_0027769.jpg
+HAM_0005550,ISIC_0030407,nv,follow_up,55.0,male,trunk,ISIC_0030407.jpg
+HAM_0001893,ISIC_0025110,nv,follow_up,40.0,female,trunk,ISIC_0025110.jpg
+HAM_0000208,ISIC_0032681,bkl,consensus,70.0,male,scalp,ISIC_0032681.jpg
+HAM_0004003,ISIC_0031097,nv,follow_up,65.0,female,upper extremity,ISIC_0031097.jpg
+HAM_0003180,ISIC_0031058,nv,follow_up,40.0,male,upper extremity,ISIC_0031058.jpg
+HAM_0001881,ISIC_0032340,nv,histo,20.0,female,lower extremity,ISIC_0032340.jpg
+HAM_0003545,ISIC_0029718,nv,follow_up,80.0,male,trunk,ISIC_0029718.jpg
+HAM_0003604,ISIC_0028125,nv,follow_up,45.0,female,upper extremity,ISIC_0028125.jpg
+HAM_0001656,ISIC_0026759,nv,histo,70.0,female,lower extremity,ISIC_0026759.jpg
+HAM_0007471,ISIC_0032536,bcc,histo,45.0,male,abdomen,ISIC_0032536.jpg
+HAM_0001863,ISIC_0032810,mel,histo,70.0,male,upper extremity,ISIC_0032810.jpg
+HAM_0001878,ISIC_0028165,bkl,histo,60.0,female,chest,ISIC_0028165.jpg
+HAM_0002053,ISIC_0028715,nv,histo,60.0,female,chest,ISIC_0028715.jpg
+HAM_0003365,ISIC_0033682,nv,consensus,45.0,female,unknown,ISIC_0033682.jpg
+HAM_0002112,ISIC_0030820,nv,follow_up,55.0,male,upper extremity,ISIC_0030820.jpg
+HAM_0003588,ISIC_0025232,nv,follow_up,40.0,male,upper extremity,ISIC_0025232.jpg
+HAM_0007025,ISIC_0029963,nv,histo,20.0,female,back,ISIC_0029963.jpg
+HAM_0001931,ISIC_0026755,nv,follow_up,45.0,female,upper extremity,ISIC_0026755.jpg
+HAM_0001299,ISIC_0026545,mel,histo,55.0,female,back,ISIC_0026545.jpg
+HAM_0000089,ISIC_0026783,bkl,consensus,75.0,male,face,ISIC_0026783.jpg
+HAM_0004150,ISIC_0026632,nv,follow_up,45.0,female,upper extremity,ISIC_0026632.jpg
+HAM_0005068,ISIC_0026156,bcc,histo,80.0,male,face,ISIC_0026156.jpg
+HAM_0002652,ISIC_0025442,nv,histo,25.0,male,lower extremity,ISIC_0025442.jpg
+HAM_0004668,ISIC_0027272,nv,follow_up,45.0,female,lower extremity,ISIC_0027272.jpg
+HAM_0005555,ISIC_0032079,mel,histo,60.0,female,chest,ISIC_0032079.jpg
+HAM_0005381,ISIC_0031598,mel,histo,45.0,female,lower extremity,ISIC_0031598.jpg
+HAM_0005823,ISIC_0024872,nv,follow_up,55.0,male,upper extremity,ISIC_0024872.jpg
+HAM_0003810,ISIC_0034309,nv,consensus,40.0,male,unknown,ISIC_0034309.jpg
+HAM_0001093,ISIC_0032198,nv,follow_up,75.0,female,upper extremity,ISIC_0032198.jpg
+HAM_0003021,ISIC_0032283,bkl,histo,75.0,female,face,ISIC_0032283.jpg
+HAM_0001164,ISIC_0030021,df,histo,50.0,female,upper extremity,ISIC_0030021.jpg
+HAM_0004866,ISIC_0032184,nv,histo,70.0,female,back,ISIC_0032184.jpg
+HAM_0003657,ISIC_0026740,nv,follow_up,65.0,female,trunk,ISIC_0026740.jpg
+HAM_0003785,ISIC_0025776,nv,histo,65.0,male,back,ISIC_0025776.jpg
+HAM_0002147,ISIC_0029537,nv,consensus,5.0,female,hand,ISIC_0029537.jpg
+HAM_0005863,ISIC_0029336,nv,follow_up,55.0,male,abdomen,ISIC_0029336.jpg
+HAM_0004566,ISIC_0029394,bkl,histo,55.0,female,lower extremity,ISIC_0029394.jpg
+HAM_0004314,ISIC_0029758,nv,follow_up,60.0,female,trunk,ISIC_0029758.jpg
+HAM_0003244,ISIC_0027368,nv,follow_up,60.0,male,abdomen,ISIC_0027368.jpg
+HAM_0001133,ISIC_0034179,nv,histo,20.0,female,back,ISIC_0034179.jpg
+HAM_0006141,ISIC_0024603,nv,follow_up,65.0,female,lower extremity,ISIC_0024603.jpg
+HAM_0000067,ISIC_0034153,nv,histo,50.0,female,ear,ISIC_0034153.jpg
+HAM_0003927,ISIC_0032756,bkl,histo,60.0,female,lower extremity,ISIC_0032756.jpg
+HAM_0002716,ISIC_0030779,nv,follow_up,65.0,male,lower extremity,ISIC_0030779.jpg
+HAM_0005796,ISIC_0030078,nv,follow_up,50.0,female,upper extremity,ISIC_0030078.jpg
+HAM_0006624,ISIC_0027595,bcc,histo,40.0,female,lower extremity,ISIC_0027595.jpg
+HAM_0003092,ISIC_0027301,nv,follow_up,40.0,female,lower extremity,ISIC_0027301.jpg
+HAM_0003772,ISIC_0024379,nv,follow_up,35.0,female,foot,ISIC_0024379.jpg
+HAM_0000565,ISIC_0025976,nv,follow_up,40.0,male,trunk,ISIC_0025976.jpg
+HAM_0004535,ISIC_0024364,nv,follow_up,45.0,male,upper extremity,ISIC_0024364.jpg
+HAM_0005193,ISIC_0026742,nv,consensus,50.0,female,ear,ISIC_0026742.jpg
+HAM_0002150,ISIC_0027364,nv,histo,25.0,male,chest,ISIC_0027364.jpg
+HAM_0004695,ISIC_0028611,bkl,histo,80.0,female,lower extremity,ISIC_0028611.jpg
+HAM_0000856,ISIC_0029885,mel,histo,35.0,male,back,ISIC_0029885.jpg
+HAM_0003690,ISIC_0034155,bcc,histo,45.0,female,unknown,ISIC_0034155.jpg
+HAM_0000015,ISIC_0031453,nv,follow_up,50.0,male,trunk,ISIC_0031453.jpg
+HAM_0006001,ISIC_0028395,nv,follow_up,45.0,female,trunk,ISIC_0028395.jpg
+HAM_0002233,ISIC_0025774,nv,follow_up,45.0,female,back,ISIC_0025774.jpg
+HAM_0002289,ISIC_0032266,nv,follow_up,55.0,female,lower extremity,ISIC_0032266.jpg
+HAM_0005697,ISIC_0032046,mel,histo,75.0,male,trunk,ISIC_0032046.jpg
+HAM_0005700,ISIC_0031904,nv,histo,45.0,female,abdomen,ISIC_0031904.jpg
+HAM_0003392,ISIC_0030240,bkl,histo,70.0,male,scalp,ISIC_0030240.jpg
+HAM_0002281,ISIC_0031193,nv,follow_up,70.0,male,lower extremity,ISIC_0031193.jpg
+HAM_0003206,ISIC_0025199,bkl,histo,60.0,female,lower extremity,ISIC_0025199.jpg
+HAM_0005914,ISIC_0028785,nv,consensus,30.0,female,lower extremity,ISIC_0028785.jpg
+HAM_0005495,ISIC_0028775,nv,follow_up,50.0,male,trunk,ISIC_0028775.jpg
+HAM_0000795,ISIC_0033468,bcc,histo,80.0,female,back,ISIC_0033468.jpg
+HAM_0005007,ISIC_0024668,nv,histo,25.0,female,unknown,ISIC_0024668.jpg
+HAM_0004330,ISIC_0030555,df,histo,70.0,male,lower extremity,ISIC_0030555.jpg
+HAM_0003799,ISIC_0031954,nv,follow_up,55.0,female,back,ISIC_0031954.jpg
+HAM_0000591,ISIC_0026654,nv,histo,70.0,male,chest,ISIC_0026654.jpg
+HAM_0001636,ISIC_0030866,nv,follow_up,50.0,female,upper extremity,ISIC_0030866.jpg
+HAM_0005380,ISIC_0027464,nv,follow_up,40.0,female,lower extremity,ISIC_0027464.jpg
+HAM_0003091,ISIC_0027235,nv,histo,25.0,female,unknown,ISIC_0027235.jpg
+HAM_0003999,ISIC_0026945,nv,follow_up,80.0,male,abdomen,ISIC_0026945.jpg
+HAM_0006839,ISIC_0028683,nv,follow_up,50.0,female,trunk,ISIC_0028683.jpg
+HAM_0002672,ISIC_0025948,akiec,histo,75.0,male,face,ISIC_0025948.jpg
+HAM_0004007,ISIC_0027596,nv,histo,35.0,female,lower extremity,ISIC_0027596.jpg
+HAM_0004656,ISIC_0027475,nv,histo,45.0,female,abdomen,ISIC_0027475.jpg
+HAM_0006881,ISIC_0028580,nv,histo,60.0,female,face,ISIC_0028580.jpg
+HAM_0004054,ISIC_0031756,nv,histo,70.0,male,hand,ISIC_0031756.jpg
+HAM_0004888,ISIC_0030107,mel,histo,20.0,female,scalp,ISIC_0030107.jpg
+HAM_0001309,ISIC_0032876,bkl,histo,60.0,female,lower extremity,ISIC_0032876.jpg
+HAM_0004645,ISIC_0030028,nv,follow_up,40.0,female,upper extremity,ISIC_0030028.jpg
+HAM_0003067,ISIC_0032084,nv,follow_up,60.0,male,abdomen,ISIC_0032084.jpg
+HAM_0002278,ISIC_0026353,nv,follow_up,40.0,male,trunk,ISIC_0026353.jpg
+HAM_0000042,ISIC_0033981,mel,histo,45.0,female,upper extremity,ISIC_0033981.jpg
+HAM_0001215,ISIC_0025260,bcc,histo,70.0,male,back,ISIC_0025260.jpg
+HAM_0005221,ISIC_0029019,nv,follow_up,40.0,male,trunk,ISIC_0029019.jpg
+HAM_0001852,ISIC_0034196,vasc,histo,80.0,male,lower extremity,ISIC_0034196.jpg
+HAM_0002841,ISIC_0032982,mel,histo,20.0,male,back,ISIC_0032982.jpg
+HAM_0001282,ISIC_0028269,nv,follow_up,45.0,female,back,ISIC_0028269.jpg
+HAM_0002550,ISIC_0027682,nv,follow_up,35.0,female,lower extremity,ISIC_0027682.jpg
+HAM_0004878,ISIC_0026802,mel,histo,85.0,male,back,ISIC_0026802.jpg
+HAM_0002092,ISIC_0031624,bkl,histo,35.0,female,lower extremity,ISIC_0031624.jpg
+HAM_0001618,ISIC_0030659,bcc,histo,60.0,male,back,ISIC_0030659.jpg
+HAM_0006733,ISIC_0024804,nv,follow_up,55.0,male,abdomen,ISIC_0024804.jpg
+HAM_0003703,ISIC_0030468,nv,follow_up,50.0,female,trunk,ISIC_0030468.jpg
+HAM_0006972,ISIC_0030340,nv,histo,75.0,male,back,ISIC_0030340.jpg
+HAM_0007008,ISIC_0031292,akiec,histo,60.0,male,hand,ISIC_0031292.jpg
+HAM_0004415,ISIC_0024532,nv,follow_up,40.0,male,abdomen,ISIC_0024532.jpg
+HAM_0001301,ISIC_0032307,bcc,histo,80.0,male,face,ISIC_0032307.jpg
+HAM_0002247,ISIC_0029205,nv,follow_up,50.0,female,back,ISIC_0029205.jpg
+HAM_0007108,ISIC_0031991,nv,histo,55.0,male,back,ISIC_0031991.jpg
+HAM_0002329,ISIC_0034272,nv,histo,45.0,female,lower extremity,ISIC_0034272.jpg
+HAM_0000364,ISIC_0024505,bkl,histo,40.0,female,face,ISIC_0024505.jpg
+HAM_0005082,ISIC_0026843,bkl,histo,65.0,female,lower extremity,ISIC_0026843.jpg
+HAM_0006539,ISIC_0032516,nv,histo,40.0,male,back,ISIC_0032516.jpg
+HAM_0002768,ISIC_0028067,nv,consensus,60.0,female,abdomen,ISIC_0028067.jpg
+HAM_0003717,ISIC_0030414,nv,follow_up,80.0,male,back,ISIC_0030414.jpg
+HAM_0000898,ISIC_0025529,bkl,histo,80.0,male,scalp,ISIC_0025529.jpg
+HAM_0004974,ISIC_0028959,nv,follow_up,45.0,male,abdomen,ISIC_0028959.jpg
+HAM_0003428,ISIC_0031170,mel,histo,85.0,female,upper extremity,ISIC_0031170.jpg
+HAM_0006881,ISIC_0026922,nv,histo,60.0,female,face,ISIC_0026922.jpg
+HAM_0003592,ISIC_0031416,nv,follow_up,50.0,male,trunk,ISIC_0031416.jpg
+HAM_0006123,ISIC_0026606,bkl,histo,70.0,female,back,ISIC_0026606.jpg
+HAM_0001148,ISIC_0030103,nv,follow_up,50.0,male,trunk,ISIC_0030103.jpg
+HAM_0005141,ISIC_0034034,mel,histo,70.0,male,back,ISIC_0034034.jpg
+HAM_0007228,ISIC_0025681,nv,histo,70.0,male,upper extremity,ISIC_0025681.jpg
+HAM_0005348,ISIC_0029765,nv,follow_up,75.0,male,trunk,ISIC_0029765.jpg
+HAM_0003035,ISIC_0024617,nv,consensus,10.0,female,upper extremity,ISIC_0024617.jpg
+HAM_0006914,ISIC_0027462,nv,histo,75.0,male,abdomen,ISIC_0027462.jpg
+HAM_0004106,ISIC_0028943,bkl,histo,70.0,male,face,ISIC_0028943.jpg
+HAM_0004426,ISIC_0026378,bkl,histo,50.0,male,face,ISIC_0026378.jpg
+HAM_0005190,ISIC_0032700,nv,histo,40.0,female,back,ISIC_0032700.jpg
+HAM_0001041,ISIC_0027942,nv,histo,10.0,female,upper extremity,ISIC_0027942.jpg
+HAM_0006381,ISIC_0025023,nv,follow_up,45.0,female,lower extremity,ISIC_0025023.jpg
+HAM_0001404,ISIC_0028533,nv,follow_up,60.0,male,lower extremity,ISIC_0028533.jpg
+HAM_0005389,ISIC_0031012,akiec,histo,70.0,male,lower extremity,ISIC_0031012.jpg
+HAM_0005961,ISIC_0033988,nv,histo,40.0,female,back,ISIC_0033988.jpg
+HAM_0006153,ISIC_0030749,nv,follow_up,45.0,female,lower extremity,ISIC_0030749.jpg
+HAM_0007325,ISIC_0026267,nv,follow_up,55.0,male,trunk,ISIC_0026267.jpg
+HAM_0006293,ISIC_0027314,nv,follow_up,60.0,male,trunk,ISIC_0027314.jpg
+HAM_0002389,ISIC_0026701,nv,follow_up,50.0,male,trunk,ISIC_0026701.jpg
+HAM_0001619,ISIC_0033065,nv,consensus,,unknown,unknown,ISIC_0033065.jpg
+HAM_0007443,ISIC_0031206,nv,histo,25.0,female,back,ISIC_0031206.jpg
+HAM_0003459,ISIC_0025697,nv,follow_up,50.0,male,upper extremity,ISIC_0025697.jpg
+HAM_0002844,ISIC_0029329,bkl,histo,85.0,male,back,ISIC_0029329.jpg
+HAM_0007331,ISIC_0031752,nv,follow_up,50.0,male,abdomen,ISIC_0031752.jpg
+HAM_0004094,ISIC_0031313,nv,follow_up,40.0,male,lower extremity,ISIC_0031313.jpg
+HAM_0004324,ISIC_0029898,nv,histo,80.0,male,abdomen,ISIC_0029898.jpg
+HAM_0004712,ISIC_0030101,nv,follow_up,55.0,female,lower extremity,ISIC_0030101.jpg
+HAM_0005601,ISIC_0032670,nv,histo,20.0,female,abdomen,ISIC_0032670.jpg
+HAM_0004690,ISIC_0027374,bkl,histo,70.0,female,back,ISIC_0027374.jpg
+HAM_0002120,ISIC_0028010,nv,histo,50.0,male,chest,ISIC_0028010.jpg
+HAM_0007343,ISIC_0033831,mel,histo,70.0,male,chest,ISIC_0033831.jpg
+HAM_0006150,ISIC_0031404,nv,histo,70.0,male,back,ISIC_0031404.jpg
+HAM_0003083,ISIC_0033428,mel,histo,75.0,male,chest,ISIC_0033428.jpg
+HAM_0003401,ISIC_0029598,akiec,histo,55.0,male,face,ISIC_0029598.jpg
+HAM_0004897,ISIC_0026293,nv,histo,30.0,female,lower extremity,ISIC_0026293.jpg
+HAM_0002730,ISIC_0025661,bkl,histo,80.0,male,scalp,ISIC_0025661.jpg
+HAM_0002894,ISIC_0033776,bkl,histo,40.0,female,abdomen,ISIC_0033776.jpg
+HAM_0004473,ISIC_0027881,nv,follow_up,40.0,female,upper extremity,ISIC_0027881.jpg
+HAM_0002418,ISIC_0030711,nv,follow_up,50.0,female,lower extremity,ISIC_0030711.jpg
+HAM_0007501,ISIC_0030780,nv,follow_up,45.0,male,trunk,ISIC_0030780.jpg
+HAM_0000050,ISIC_0030095,bkl,histo,60.0,male,upper extremity,ISIC_0030095.jpg
+HAM_0007133,ISIC_0029597,nv,histo,30.0,male,back,ISIC_0029597.jpg
+HAM_0002996,ISIC_0025496,nv,follow_up,45.0,female,trunk,ISIC_0025496.jpg
+HAM_0002402,ISIC_0033515,nv,consensus,,unknown,unknown,ISIC_0033515.jpg
+HAM_0002504,ISIC_0025455,nv,follow_up,50.0,male,back,ISIC_0025455.jpg
+HAM_0005331,ISIC_0032860,nv,histo,40.0,female,neck,ISIC_0032860.jpg
+HAM_0007376,ISIC_0032616,nv,consensus,40.0,male,back,ISIC_0032616.jpg
+HAM_0002846,ISIC_0028616,nv,follow_up,60.0,female,back,ISIC_0028616.jpg
+HAM_0001251,ISIC_0026972,nv,follow_up,45.0,male,lower extremity,ISIC_0026972.jpg
+HAM_0006993,ISIC_0030310,bkl,histo,65.0,female,neck,ISIC_0030310.jpg
+HAM_0006281,ISIC_0033791,bkl,histo,75.0,male,lower extremity,ISIC_0033791.jpg
+HAM_0005116,ISIC_0032953,nv,histo,5.0,female,lower extremity,ISIC_0032953.jpg
+HAM_0006517,ISIC_0034076,mel,histo,55.0,female,lower extremity,ISIC_0034076.jpg
+HAM_0002732,ISIC_0034022,mel,histo,65.0,male,chest,ISIC_0034022.jpg
+HAM_0001725,ISIC_0027509,bkl,histo,60.0,female,face,ISIC_0027509.jpg
+HAM_0000105,ISIC_0031362,bkl,consensus,70.0,female,trunk,ISIC_0031362.jpg
+HAM_0002357,ISIC_0031783,bkl,histo,70.0,male,neck,ISIC_0031783.jpg
+HAM_0004015,ISIC_0027892,nv,follow_up,50.0,female,lower extremity,ISIC_0027892.jpg
+HAM_0003761,ISIC_0025316,mel,histo,45.0,female,lower extremity,ISIC_0025316.jpg
+HAM_0000223,ISIC_0027968,nv,follow_up,40.0,male,upper extremity,ISIC_0027968.jpg
+HAM_0003519,ISIC_0026627,nv,follow_up,55.0,male,lower extremity,ISIC_0026627.jpg
+HAM_0005934,ISIC_0031740,nv,follow_up,45.0,male,back,ISIC_0031740.jpg
+HAM_0007411,ISIC_0028444,nv,follow_up,70.0,male,abdomen,ISIC_0028444.jpg
+HAM_0005942,ISIC_0033119,nv,histo,60.0,unknown,foot,ISIC_0033119.jpg
+HAM_0004732,ISIC_0024858,nv,follow_up,40.0,male,trunk,ISIC_0024858.jpg
+HAM_0006969,ISIC_0028007,nv,follow_up,45.0,female,lower extremity,ISIC_0028007.jpg
+HAM_0007596,ISIC_0032764,nv,consensus,20.0,male,back,ISIC_0032764.jpg
+HAM_0002909,ISIC_0033790,df,histo,50.0,male,lower extremity,ISIC_0033790.jpg
+HAM_0002575,ISIC_0026781,nv,histo,55.0,female,back,ISIC_0026781.jpg
+HAM_0006457,ISIC_0027987,nv,histo,40.0,male,lower extremity,ISIC_0027987.jpg
+HAM_0001891,ISIC_0024466,nv,histo,50.0,male,scalp,ISIC_0024466.jpg
+HAM_0001438,ISIC_0030490,nv,follow_up,55.0,male,back,ISIC_0030490.jpg
+HAM_0003429,ISIC_0028807,bcc,histo,70.0,male,back,ISIC_0028807.jpg
+HAM_0005335,ISIC_0031580,bkl,histo,40.0,male,upper extremity,ISIC_0031580.jpg
+HAM_0005561,ISIC_0031080,nv,histo,30.0,female,abdomen,ISIC_0031080.jpg
+HAM_0004156,ISIC_0024387,nv,histo,65.0,female,lower extremity,ISIC_0024387.jpg
+HAM_0001406,ISIC_0030914,nv,histo,25.0,female,chest,ISIC_0030914.jpg
+HAM_0001031,ISIC_0030626,nv,histo,40.0,male,trunk,ISIC_0030626.jpg
+HAM_0006718,ISIC_0026763,nv,follow_up,45.0,female,genital,ISIC_0026763.jpg
+HAM_0003347,ISIC_0032416,nv,follow_up,55.0,female,lower extremity,ISIC_0032416.jpg
+HAM_0004663,ISIC_0025809,nv,histo,55.0,male,upper extremity,ISIC_0025809.jpg
+HAM_0002395,ISIC_0029750,nv,follow_up,40.0,female,trunk,ISIC_0029750.jpg
+HAM_0003632,ISIC_0029274,nv,follow_up,45.0,male,upper extremity,ISIC_0029274.jpg
+HAM_0004785,ISIC_0030788,nv,follow_up,60.0,male,back,ISIC_0030788.jpg
+HAM_0000835,ISIC_0026530,bkl,confocal,55.0,female,face,ISIC_0026530.jpg
+HAM_0007223,ISIC_0024783,nv,follow_up,35.0,female,abdomen,ISIC_0024783.jpg
+HAM_0005480,ISIC_0025992,akiec,histo,65.0,male,face,ISIC_0025992.jpg
+HAM_0001777,ISIC_0034084,nv,histo,35.0,female,lower extremity,ISIC_0034084.jpg
+HAM_0004730,ISIC_0032297,nv,follow_up,75.0,male,trunk,ISIC_0032297.jpg
+HAM_0003210,ISIC_0030237,nv,follow_up,45.0,female,upper extremity,ISIC_0030237.jpg
+HAM_0002239,ISIC_0028021,nv,follow_up,70.0,female,lower extremity,ISIC_0028021.jpg
+HAM_0003969,ISIC_0032627,nv,histo,15.0,female,chest,ISIC_0032627.jpg
+HAM_0005397,ISIC_0028105,nv,follow_up,35.0,male,lower extremity,ISIC_0028105.jpg
+HAM_0000415,ISIC_0025680,vasc,consensus,55.0,female,trunk,ISIC_0025680.jpg
+HAM_0005748,ISIC_0034065,mel,histo,50.0,male,trunk,ISIC_0034065.jpg
+HAM_0004963,ISIC_0033071,nv,histo,45.0,male,upper extremity,ISIC_0033071.jpg
+HAM_0006675,ISIC_0033816,nv,histo,65.0,female,upper extremity,ISIC_0033816.jpg
+HAM_0003004,ISIC_0028889,nv,follow_up,65.0,female,trunk,ISIC_0028889.jpg
+HAM_0003124,ISIC_0031512,nv,follow_up,75.0,male,abdomen,ISIC_0031512.jpg
+HAM_0007536,ISIC_0025445,nv,follow_up,55.0,female,abdomen,ISIC_0025445.jpg
+HAM_0004127,ISIC_0031700,nv,histo,55.0,male,back,ISIC_0031700.jpg
+HAM_0002259,ISIC_0028333,nv,follow_up,75.0,male,lower extremity,ISIC_0028333.jpg
+HAM_0003082,ISIC_0029579,nv,follow_up,30.0,female,neck,ISIC_0029579.jpg
+HAM_0007266,ISIC_0031909,nv,follow_up,45.0,male,lower extremity,ISIC_0031909.jpg
+HAM_0005351,ISIC_0032590,nv,histo,20.0,female,lower extremity,ISIC_0032590.jpg
+HAM_0003216,ISIC_0034015,bcc,histo,85.0,female,face,ISIC_0034015.jpg
+HAM_0005976,ISIC_0030638,nv,follow_up,65.0,male,abdomen,ISIC_0030638.jpg
+HAM_0001569,ISIC_0030994,nv,follow_up,45.0,male,back,ISIC_0030994.jpg
+HAM_0005540,ISIC_0024525,mel,histo,65.0,male,upper extremity,ISIC_0024525.jpg
+HAM_0000952,ISIC_0026009,mel,histo,80.0,female,lower extremity,ISIC_0026009.jpg
+HAM_0005184,ISIC_0029644,bcc,histo,40.0,female,lower extremity,ISIC_0029644.jpg
+HAM_0007278,ISIC_0032300,nv,histo,,female,chest,ISIC_0032300.jpg
+HAM_0004746,ISIC_0029021,mel,histo,65.0,female,back,ISIC_0029021.jpg
+HAM_0003912,ISIC_0030741,nv,histo,35.0,female,abdomen,ISIC_0030741.jpg
+HAM_0005303,ISIC_0033240,mel,histo,70.0,male,scalp,ISIC_0033240.jpg
+HAM_0004118,ISIC_0032593,nv,histo,30.0,female,trunk,ISIC_0032593.jpg
+HAM_0003667,ISIC_0026427,nv,histo,10.0,male,chest,ISIC_0026427.jpg
+HAM_0004174,ISIC_0032281,nv,histo,40.0,male,back,ISIC_0032281.jpg
+HAM_0002329,ISIC_0032911,nv,histo,45.0,female,lower extremity,ISIC_0032911.jpg
+HAM_0007309,ISIC_0025151,nv,follow_up,30.0,male,abdomen,ISIC_0025151.jpg
+HAM_0002756,ISIC_0027157,nv,follow_up,30.0,male,lower extremity,ISIC_0027157.jpg
+HAM_0002432,ISIC_0029775,nv,histo,45.0,male,lower extremity,ISIC_0029775.jpg
+HAM_0007512,ISIC_0028546,nv,follow_up,50.0,male,lower extremity,ISIC_0028546.jpg
+HAM_0005419,ISIC_0030524,nv,follow_up,35.0,male,upper extremity,ISIC_0030524.jpg
+HAM_0006699,ISIC_0029893,mel,histo,65.0,male,face,ISIC_0029893.jpg
+HAM_0003134,ISIC_0027001,nv,follow_up,40.0,female,trunk,ISIC_0027001.jpg
+HAM_0000498,ISIC_0029067,akiec,histo,65.0,male,upper extremity,ISIC_0029067.jpg
+HAM_0004724,ISIC_0024924,nv,histo,55.0,male,back,ISIC_0024924.jpg
+HAM_0000265,ISIC_0027283,nv,follow_up,50.0,female,trunk,ISIC_0027283.jpg
+HAM_0001131,ISIC_0029601,nv,follow_up,35.0,male,upper extremity,ISIC_0029601.jpg
+HAM_0000216,ISIC_0034121,nv,histo,20.0,male,foot,ISIC_0034121.jpg
+HAM_0004396,ISIC_0028913,bkl,histo,65.0,male,upper extremity,ISIC_0028913.jpg
+HAM_0007422,ISIC_0024862,nv,histo,85.0,male,genital,ISIC_0024862.jpg
+HAM_0002368,ISIC_0024841,nv,histo,60.0,male,back,ISIC_0024841.jpg
+HAM_0002018,ISIC_0029501,bcc,histo,70.0,male,upper extremity,ISIC_0029501.jpg
+HAM_0006521,ISIC_0025155,mel,histo,80.0,male,lower extremity,ISIC_0025155.jpg
+HAM_0005026,ISIC_0028978,bcc,histo,40.0,female,abdomen,ISIC_0028978.jpg
+HAM_0001511,ISIC_0034060,nv,histo,30.0,female,back,ISIC_0034060.jpg
+HAM_0002705,ISIC_0027178,akiec,histo,65.0,male,scalp,ISIC_0027178.jpg
+HAM_0001497,ISIC_0030334,nv,histo,50.0,male,upper extremity,ISIC_0030334.jpg
+HAM_0006303,ISIC_0026911,nv,histo,55.0,male,abdomen,ISIC_0026911.jpg
+HAM_0001229,ISIC_0032401,nv,follow_up,25.0,female,upper extremity,ISIC_0032401.jpg
+HAM_0006435,ISIC_0033573,mel,histo,50.0,male,back,ISIC_0033573.jpg
+HAM_0006292,ISIC_0029058,nv,follow_up,50.0,male,trunk,ISIC_0029058.jpg
+HAM_0000468,ISIC_0032663,nv,histo,5.0,female,lower extremity,ISIC_0032663.jpg
+HAM_0005279,ISIC_0030322,nv,follow_up,45.0,female,lower extremity,ISIC_0030322.jpg
+HAM_0003407,ISIC_0026971,nv,follow_up,35.0,female,trunk,ISIC_0026971.jpg
+HAM_0003789,ISIC_0026016,bkl,confocal,55.0,female,face,ISIC_0026016.jpg
+HAM_0005539,ISIC_0033409,nv,histo,30.0,female,lower extremity,ISIC_0033409.jpg
+HAM_0005634,ISIC_0025944,nv,follow_up,40.0,male,lower extremity,ISIC_0025944.jpg
+HAM_0003373,ISIC_0024515,bcc,histo,65.0,male,back,ISIC_0024515.jpg
+HAM_0000741,ISIC_0025956,nv,consensus,35.0,male,back,ISIC_0025956.jpg
+HAM_0006582,ISIC_0029487,nv,follow_up,55.0,male,trunk,ISIC_0029487.jpg
+HAM_0000328,ISIC_0025482,nv,follow_up,40.0,male,lower extremity,ISIC_0025482.jpg
+HAM_0002155,ISIC_0027696,nv,follow_up,40.0,female,back,ISIC_0027696.jpg
+HAM_0002363,ISIC_0033058,nv,histo,50.0,male,upper extremity,ISIC_0033058.jpg
+HAM_0005880,ISIC_0025117,nv,histo,25.0,female,hand,ISIC_0025117.jpg
+HAM_0002615,ISIC_0033494,akiec,histo,70.0,male,scalp,ISIC_0033494.jpg
+HAM_0002553,ISIC_0032931,nv,consensus,70.0,male,trunk,ISIC_0032931.jpg
+HAM_0005439,ISIC_0033597,nv,consensus,,unknown,unknown,ISIC_0033597.jpg
+HAM_0001390,ISIC_0027920,bcc,histo,75.0,male,face,ISIC_0027920.jpg
+HAM_0007292,ISIC_0031626,nv,follow_up,45.0,male,trunk,ISIC_0031626.jpg
+HAM_0002299,ISIC_0032013,bkl,histo,75.0,female,face,ISIC_0032013.jpg
+HAM_0001752,ISIC_0028925,bkl,consensus,70.0,female,lower extremity,ISIC_0028925.jpg
+HAM_0001617,ISIC_0027091,nv,histo,15.0,male,foot,ISIC_0027091.jpg
+HAM_0006704,ISIC_0025464,nv,follow_up,50.0,male,lower extremity,ISIC_0025464.jpg
+HAM_0003833,ISIC_0031149,nv,histo,75.0,female,lower extremity,ISIC_0031149.jpg
+HAM_0000365,ISIC_0026534,nv,follow_up,70.0,male,lower extremity,ISIC_0026534.jpg
+HAM_0001163,ISIC_0028997,nv,follow_up,35.0,female,face,ISIC_0028997.jpg
+HAM_0000132,ISIC_0032453,nv,follow_up,70.0,male,abdomen,ISIC_0032453.jpg
+HAM_0004669,ISIC_0028543,mel,histo,55.0,female,upper extremity,ISIC_0028543.jpg
+HAM_0000273,ISIC_0027066,nv,histo,65.0,male,upper extremity,ISIC_0027066.jpg
+HAM_0003458,ISIC_0024623,bkl,histo,85.0,female,chest,ISIC_0024623.jpg
+HAM_0000692,ISIC_0025364,nv,follow_up,50.0,female,lower extremity,ISIC_0025364.jpg
+HAM_0005549,ISIC_0028802,nv,follow_up,50.0,female,trunk,ISIC_0028802.jpg
+HAM_0004374,ISIC_0030651,nv,follow_up,35.0,male,back,ISIC_0030651.jpg
+HAM_0004783,ISIC_0025671,nv,histo,30.0,female,foot,ISIC_0025671.jpg
+HAM_0002917,ISIC_0032506,nv,follow_up,60.0,male,abdomen,ISIC_0032506.jpg
+HAM_0003862,ISIC_0033031,vasc,histo,45.0,male,upper extremity,ISIC_0033031.jpg
+HAM_0003175,ISIC_0030979,nv,histo,5.0,male,lower extremity,ISIC_0030979.jpg
+HAM_0001572,ISIC_0028933,nv,follow_up,35.0,male,lower extremity,ISIC_0028933.jpg
+HAM_0005395,ISIC_0027471,nv,histo,75.0,female,lower extremity,ISIC_0027471.jpg
+HAM_0003887,ISIC_0033354,bcc,histo,65.0,male,face,ISIC_0033354.jpg
+HAM_0006769,ISIC_0030721,bkl,histo,85.0,male,back,ISIC_0030721.jpg
+HAM_0005953,ISIC_0033534,mel,histo,35.0,female,upper extremity,ISIC_0033534.jpg
+HAM_0002515,ISIC_0028744,nv,histo,50.0,male,back,ISIC_0028744.jpg
+HAM_0004027,ISIC_0024595,bcc,histo,65.0,female,back,ISIC_0024595.jpg
+HAM_0000698,ISIC_0027431,nv,consensus,,male,foot,ISIC_0027431.jpg
+HAM_0004627,ISIC_0031597,bcc,histo,85.0,female,back,ISIC_0031597.jpg
+HAM_0001813,ISIC_0030609,nv,histo,60.0,male,trunk,ISIC_0030609.jpg
+HAM_0004350,ISIC_0033970,nv,consensus,40.0,female,unknown,ISIC_0033970.jpg
+HAM_0004303,ISIC_0033932,nv,histo,60.0,female,upper extremity,ISIC_0033932.jpg
+HAM_0005247,ISIC_0024687,nv,follow_up,50.0,female,lower extremity,ISIC_0024687.jpg
+HAM_0001484,ISIC_0032623,nv,histo,40.0,female,upper extremity,ISIC_0032623.jpg
+HAM_0003742,ISIC_0031631,nv,histo,20.0,female,back,ISIC_0031631.jpg
+HAM_0002475,ISIC_0026685,nv,follow_up,70.0,female,foot,ISIC_0026685.jpg
+HAM_0007157,ISIC_0030600,nv,follow_up,35.0,male,foot,ISIC_0030600.jpg
+HAM_0006158,ISIC_0033972,nv,histo,40.0,male,back,ISIC_0033972.jpg
+HAM_0000154,ISIC_0025930,nv,follow_up,35.0,female,trunk,ISIC_0025930.jpg
+HAM_0006763,ISIC_0034005,mel,histo,75.0,male,foot,ISIC_0034005.jpg
+HAM_0004308,ISIC_0027370,bkl,consensus,50.0,female,back,ISIC_0027370.jpg
+HAM_0000112,ISIC_0033465,bkl,histo,55.0,female,face,ISIC_0033465.jpg
+HAM_0003151,ISIC_0024556,nv,follow_up,50.0,female,foot,ISIC_0024556.jpg
+HAM_0000821,ISIC_0031465,bkl,histo,75.0,male,back,ISIC_0031465.jpg
+HAM_0002298,ISIC_0031483,nv,histo,25.0,male,lower extremity,ISIC_0031483.jpg
+HAM_0002433,ISIC_0032011,nv,follow_up,45.0,female,upper extremity,ISIC_0032011.jpg
+HAM_0006275,ISIC_0029186,nv,follow_up,35.0,male,lower extremity,ISIC_0029186.jpg
+HAM_0006560,ISIC_0027802,akiec,histo,50.0,male,face,ISIC_0027802.jpg
+HAM_0006104,ISIC_0030663,nv,histo,30.0,male,back,ISIC_0030663.jpg
+HAM_0006876,ISIC_0032460,bkl,consensus,70.0,male,back,ISIC_0032460.jpg
+HAM_0006723,ISIC_0026365,bkl,histo,45.0,male,lower extremity,ISIC_0026365.jpg
+HAM_0005682,ISIC_0028770,nv,follow_up,50.0,female,lower extremity,ISIC_0028770.jpg
+HAM_0005385,ISIC_0028754,nv,follow_up,45.0,male,abdomen,ISIC_0028754.jpg
+HAM_0004157,ISIC_0031610,nv,follow_up,40.0,male,lower extremity,ISIC_0031610.jpg
+HAM_0001994,ISIC_0033923,nv,histo,60.0,female,back,ISIC_0033923.jpg
+HAM_0004709,ISIC_0026558,mel,histo,65.0,male,back,ISIC_0026558.jpg
+HAM_0001011,ISIC_0032498,bkl,consensus,55.0,male,face,ISIC_0032498.jpg
+HAM_0001813,ISIC_0030858,nv,histo,60.0,male,trunk,ISIC_0030858.jpg
+HAM_0002946,ISIC_0031663,nv,histo,40.0,female,abdomen,ISIC_0031663.jpg
+HAM_0004562,ISIC_0031387,nv,follow_up,45.0,male,abdomen,ISIC_0031387.jpg
+HAM_0002458,ISIC_0026155,nv,follow_up,50.0,male,lower extremity,ISIC_0026155.jpg
+HAM_0004234,ISIC_0025984,bkl,histo,85.0,female,chest,ISIC_0025984.jpg
+HAM_0002743,ISIC_0030439,nv,follow_up,40.0,male,abdomen,ISIC_0030439.jpg
+HAM_0003625,ISIC_0033802,mel,histo,75.0,male,abdomen,ISIC_0033802.jpg
+HAM_0005190,ISIC_0034203,nv,histo,40.0,female,back,ISIC_0034203.jpg
+HAM_0003077,ISIC_0031230,nv,follow_up,40.0,female,lower extremity,ISIC_0031230.jpg
+HAM_0002646,ISIC_0029781,akiec,histo,75.0,male,face,ISIC_0029781.jpg
+HAM_0005931,ISIC_0031191,akiec,histo,60.0,male,lower extremity,ISIC_0031191.jpg
+HAM_0002398,ISIC_0028208,nv,follow_up,70.0,female,foot,ISIC_0028208.jpg
+HAM_0006868,ISIC_0031050,bkl,histo,70.0,female,lower extremity,ISIC_0031050.jpg
+HAM_0004865,ISIC_0028157,nv,follow_up,75.0,female,lower extremity,ISIC_0028157.jpg
+HAM_0006869,ISIC_0032711,nv,histo,45.0,female,back,ISIC_0032711.jpg
+HAM_0002027,ISIC_0032697,nv,consensus,70.0,male,trunk,ISIC_0032697.jpg
+HAM_0002624,ISIC_0028282,nv,follow_up,50.0,male,foot,ISIC_0028282.jpg
+HAM_0001849,ISIC_0028966,nv,histo,10.0,female,lower extremity,ISIC_0028966.jpg
+HAM_0005355,ISIC_0031731,nv,follow_up,35.0,female,lower extremity,ISIC_0031731.jpg
+HAM_0001628,ISIC_0024810,nv,follow_up,50.0,male,trunk,ISIC_0024810.jpg
+HAM_0001749,ISIC_0033372,bcc,histo,70.0,male,chest,ISIC_0033372.jpg
+HAM_0003356,ISIC_0032572,nv,consensus,45.0,female,unknown,ISIC_0032572.jpg
+HAM_0002427,ISIC_0031384,bcc,histo,85.0,male,back,ISIC_0031384.jpg
+HAM_0005970,ISIC_0032806,mel,histo,65.0,male,chest,ISIC_0032806.jpg
+HAM_0000101,ISIC_0032100,nv,follow_up,75.0,female,abdomen,ISIC_0032100.jpg
+HAM_0003313,ISIC_0032107,nv,histo,70.0,female,back,ISIC_0032107.jpg
+HAM_0004176,ISIC_0033373,nv,histo,0.0,male,upper extremity,ISIC_0033373.jpg
+HAM_0001306,ISIC_0026603,nv,consensus,75.0,female,back,ISIC_0026603.jpg
+HAM_0006758,ISIC_0029234,nv,follow_up,35.0,male,lower extremity,ISIC_0029234.jpg
+HAM_0000208,ISIC_0033509,bkl,consensus,70.0,male,scalp,ISIC_0033509.jpg
+HAM_0006241,ISIC_0031379,nv,histo,40.0,male,back,ISIC_0031379.jpg
+HAM_0000782,ISIC_0030723,bkl,histo,75.0,female,face,ISIC_0030723.jpg
+HAM_0002276,ISIC_0025366,bkl,consensus,50.0,female,trunk,ISIC_0025366.jpg
+HAM_0001795,ISIC_0030611,nv,follow_up,30.0,female,upper extremity,ISIC_0030611.jpg
+HAM_0006111,ISIC_0032185,bcc,histo,45.0,female,back,ISIC_0032185.jpg
+HAM_0006791,ISIC_0025514,nv,follow_up,75.0,female,lower extremity,ISIC_0025514.jpg
+HAM_0006104,ISIC_0026323,nv,histo,30.0,male,back,ISIC_0026323.jpg
+HAM_0001682,ISIC_0026630,nv,follow_up,50.0,male,trunk,ISIC_0026630.jpg
+HAM_0000921,ISIC_0026098,nv,follow_up,55.0,male,abdomen,ISIC_0026098.jpg
+HAM_0001368,ISIC_0029445,nv,follow_up,30.0,male,genital,ISIC_0029445.jpg
+HAM_0005681,ISIC_0027234,mel,histo,65.0,male,upper extremity,ISIC_0027234.jpg
+HAM_0007588,ISIC_0031728,bcc,histo,55.0,female,back,ISIC_0031728.jpg
+HAM_0003321,ISIC_0032929,bkl,histo,75.0,female,face,ISIC_0032929.jpg
+HAM_0001855,ISIC_0033913,bkl,histo,75.0,male,back,ISIC_0033913.jpg
+HAM_0003943,ISIC_0025973,bkl,histo,80.0,female,lower extremity,ISIC_0025973.jpg
+HAM_0005684,ISIC_0032468,df,histo,75.0,female,lower extremity,ISIC_0032468.jpg
+HAM_0000121,ISIC_0027025,bkl,consensus,70.0,male,trunk,ISIC_0027025.jpg
+HAM_0002197,ISIC_0028709,mel,histo,50.0,male,back,ISIC_0028709.jpg
+HAM_0000872,ISIC_0029323,bcc,histo,75.0,male,chest,ISIC_0029323.jpg
+HAM_0003782,ISIC_0027102,mel,histo,35.0,female,abdomen,ISIC_0027102.jpg
+HAM_0000756,ISIC_0025279,nv,follow_up,45.0,female,lower extremity,ISIC_0025279.jpg
+HAM_0001623,ISIC_0027099,nv,histo,85.0,female,unknown,ISIC_0027099.jpg
+HAM_0005229,ISIC_0030003,nv,follow_up,35.0,male,lower extremity,ISIC_0030003.jpg
+HAM_0000398,ISIC_0027064,bkl,histo,60.0,female,lower extremity,ISIC_0027064.jpg
+HAM_0007476,ISIC_0029296,nv,histo,40.0,female,back,ISIC_0029296.jpg
+HAM_0001720,ISIC_0032819,nv,histo,45.0,male,abdomen,ISIC_0032819.jpg
+HAM_0001283,ISIC_0026845,bcc,histo,80.0,male,chest,ISIC_0026845.jpg
+HAM_0000524,ISIC_0026069,bkl,confocal,65.0,female,face,ISIC_0026069.jpg
+HAM_0001919,ISIC_0026424,nv,histo,15.0,male,trunk,ISIC_0026424.jpg
+HAM_0001428,ISIC_0026268,mel,histo,80.0,male,face,ISIC_0026268.jpg
+HAM_0001277,ISIC_0031927,akiec,histo,75.0,male,chest,ISIC_0031927.jpg
+HAM_0002367,ISIC_0034240,nv,histo,60.0,male,abdomen,ISIC_0034240.jpg
+HAM_0006848,ISIC_0031129,nv,follow_up,45.0,female,foot,ISIC_0031129.jpg
+HAM_0000727,ISIC_0029961,nv,follow_up,50.0,male,lower extremity,ISIC_0029961.jpg
+HAM_0005659,ISIC_0028896,nv,follow_up,35.0,male,lower extremity,ISIC_0028896.jpg
+HAM_0006229,ISIC_0027733,nv,follow_up,40.0,male,trunk,ISIC_0027733.jpg
+HAM_0003826,ISIC_0027004,bcc,histo,70.0,male,chest,ISIC_0027004.jpg
+HAM_0002235,ISIC_0032569,mel,histo,30.0,male,back,ISIC_0032569.jpg
+HAM_0005945,ISIC_0032053,nv,follow_up,50.0,male,lower extremity,ISIC_0032053.jpg
+HAM_0001811,ISIC_0028579,mel,histo,35.0,female,neck,ISIC_0028579.jpg
+HAM_0000981,ISIC_0024311,nv,follow_up,75.0,female,back,ISIC_0024311.jpg
+HAM_0003921,ISIC_0025728,nv,follow_up,50.0,male,trunk,ISIC_0025728.jpg
+HAM_0002569,ISIC_0034018,nv,consensus,30.0,male,back,ISIC_0034018.jpg
+HAM_0006935,ISIC_0026628,nv,follow_up,50.0,male,back,ISIC_0026628.jpg
+HAM_0004443,ISIC_0031473,nv,histo,75.0,male,face,ISIC_0031473.jpg
+HAM_0005785,ISIC_0028489,mel,histo,70.0,male,upper extremity,ISIC_0028489.jpg
+HAM_0004507,ISIC_0024554,mel,histo,65.0,female,face,ISIC_0024554.jpg
+HAM_0007180,ISIC_0033272,mel,histo,65.0,male,face,ISIC_0033272.jpg
+HAM_0002007,ISIC_0024476,nv,histo,85.0,male,lower extremity,ISIC_0024476.jpg
+HAM_0005636,ISIC_0032984,mel,histo,70.0,male,back,ISIC_0032984.jpg
+HAM_0002372,ISIC_0034303,bkl,histo,65.0,male,neck,ISIC_0034303.jpg
+HAM_0004878,ISIC_0029056,mel,histo,85.0,male,back,ISIC_0029056.jpg
+HAM_0004272,ISIC_0032957,nv,histo,30.0,male,upper extremity,ISIC_0032957.jpg
+HAM_0006158,ISIC_0033367,nv,histo,40.0,male,back,ISIC_0033367.jpg
+HAM_0003400,ISIC_0026167,mel,histo,50.0,male,face,ISIC_0026167.jpg
+HAM_0002318,ISIC_0026797,nv,follow_up,50.0,male,upper extremity,ISIC_0026797.jpg
+HAM_0006217,ISIC_0031043,akiec,histo,85.0,male,face,ISIC_0031043.jpg
+HAM_0007447,ISIC_0030489,nv,follow_up,30.0,male,abdomen,ISIC_0030489.jpg
+HAM_0004487,ISIC_0028989,bcc,histo,65.0,male,lower extremity,ISIC_0028989.jpg
+HAM_0005566,ISIC_0032746,nv,histo,70.0,male,chest,ISIC_0032746.jpg
+HAM_0000675,ISIC_0033418,nv,consensus,35.0,male,abdomen,ISIC_0033418.jpg
+HAM_0002761,ISIC_0029068,bkl,histo,60.0,male,face,ISIC_0029068.jpg
+HAM_0000555,ISIC_0026791,nv,follow_up,60.0,female,trunk,ISIC_0026791.jpg
+HAM_0005300,ISIC_0033767,nv,histo,35.0,female,lower extremity,ISIC_0033767.jpg
+HAM_0000855,ISIC_0033897,nv,histo,45.0,male,upper extremity,ISIC_0033897.jpg
+HAM_0000318,ISIC_0028750,bkl,histo,55.0,female,face,ISIC_0028750.jpg
+HAM_0001983,ISIC_0030377,bkl,histo,70.0,male,back,ISIC_0030377.jpg
+HAM_0000169,ISIC_0032960,mel,histo,,male,face,ISIC_0032960.jpg
+HAM_0004717,ISIC_0025227,nv,histo,50.0,male,back,ISIC_0025227.jpg
+HAM_0004564,ISIC_0026761,nv,histo,15.0,female,back,ISIC_0026761.jpg
+HAM_0001584,ISIC_0029004,nv,follow_up,65.0,female,lower extremity,ISIC_0029004.jpg
+HAM_0007014,ISIC_0027798,nv,histo,45.0,female,abdomen,ISIC_0027798.jpg
+HAM_0004933,ISIC_0025558,nv,follow_up,45.0,female,lower extremity,ISIC_0025558.jpg
+HAM_0002799,ISIC_0027975,nv,follow_up,30.0,male,neck,ISIC_0027975.jpg
+HAM_0005406,ISIC_0027807,nv,follow_up,45.0,female,upper extremity,ISIC_0027807.jpg
+HAM_0003878,ISIC_0031072,nv,follow_up,30.0,female,foot,ISIC_0031072.jpg
+HAM_0003466,ISIC_0033038,mel,histo,70.0,female,lower extremity,ISIC_0033038.jpg
+HAM_0001403,ISIC_0025852,nv,follow_up,50.0,male,abdomen,ISIC_0025852.jpg
+HAM_0001141,ISIC_0030697,nv,histo,25.0,male,back,ISIC_0030697.jpg
+HAM_0006135,ISIC_0031044,akiec,histo,60.0,male,face,ISIC_0031044.jpg
+HAM_0005433,ISIC_0033906,nv,histo,55.0,female,trunk,ISIC_0033906.jpg
+HAM_0000919,ISIC_0025204,nv,follow_up,35.0,female,trunk,ISIC_0025204.jpg
+HAM_0005008,ISIC_0030919,nv,histo,60.0,male,lower extremity,ISIC_0030919.jpg
+HAM_0004300,ISIC_0025266,bcc,histo,65.0,female,upper extremity,ISIC_0025266.jpg
+HAM_0007011,ISIC_0032493,nv,follow_up,55.0,female,trunk,ISIC_0032493.jpg
+HAM_0005272,ISIC_0028786,nv,follow_up,65.0,female,trunk,ISIC_0028786.jpg
+HAM_0004621,ISIC_0030746,bcc,histo,70.0,female,back,ISIC_0030746.jpg
+HAM_0000858,ISIC_0030944,nv,follow_up,35.0,male,trunk,ISIC_0030944.jpg
+HAM_0003290,ISIC_0031735,df,histo,80.0,male,upper extremity,ISIC_0031735.jpg
+HAM_0004837,ISIC_0030735,nv,follow_up,50.0,female,lower extremity,ISIC_0030735.jpg
+HAM_0005661,ISIC_0025053,nv,follow_up,50.0,female,abdomen,ISIC_0025053.jpg
+HAM_0000879,ISIC_0033203,bcc,histo,65.0,female,back,ISIC_0033203.jpg
+HAM_0006675,ISIC_0032846,nv,histo,65.0,female,upper extremity,ISIC_0032846.jpg
+HAM_0004923,ISIC_0030444,nv,histo,20.0,male,back,ISIC_0030444.jpg
+HAM_0000343,ISIC_0027824,nv,follow_up,60.0,male,lower extremity,ISIC_0027824.jpg
+HAM_0007583,ISIC_0033612,mel,histo,55.0,female,upper extremity,ISIC_0033612.jpg
+HAM_0004949,ISIC_0033883,mel,histo,55.0,male,back,ISIC_0033883.jpg
+HAM_0000861,ISIC_0026125,nv,histo,20.0,female,lower extremity,ISIC_0026125.jpg
+HAM_0001272,ISIC_0032968,mel,histo,85.0,male,upper extremity,ISIC_0032968.jpg
+HAM_0001946,ISIC_0029333,nv,follow_up,40.0,male,trunk,ISIC_0029333.jpg
+HAM_0000547,ISIC_0033222,nv,histo,55.0,male,back,ISIC_0033222.jpg
+HAM_0005258,ISIC_0033262,bkl,histo,60.0,female,lower extremity,ISIC_0033262.jpg
+HAM_0004708,ISIC_0033775,nv,histo,45.0,male,trunk,ISIC_0033775.jpg
+HAM_0000918,ISIC_0029133,akiec,histo,65.0,female,face,ISIC_0029133.jpg
+HAM_0005451,ISIC_0029643,nv,follow_up,35.0,female,lower extremity,ISIC_0029643.jpg
+HAM_0000113,ISIC_0029548,bkl,histo,75.0,female,hand,ISIC_0029548.jpg
+HAM_0002493,ISIC_0027436,mel,histo,50.0,male,lower extremity,ISIC_0027436.jpg
+HAM_0001612,ISIC_0025618,nv,histo,30.0,female,foot,ISIC_0025618.jpg
+HAM_0001087,ISIC_0031785,nv,follow_up,60.0,male,lower extremity,ISIC_0031785.jpg
+HAM_0000494,ISIC_0032745,vasc,histo,55.0,male,lower extremity,ISIC_0032745.jpg
+HAM_0000180,ISIC_0029086,nv,follow_up,50.0,female,lower extremity,ISIC_0029086.jpg
+HAM_0005630,ISIC_0025864,nv,follow_up,45.0,female,lower extremity,ISIC_0025864.jpg
+HAM_0006145,ISIC_0031713,nv,histo,60.0,female,back,ISIC_0031713.jpg
+HAM_0006191,ISIC_0033530,nv,histo,45.0,male,abdomen,ISIC_0033530.jpg
+HAM_0003678,ISIC_0026197,nv,follow_up,55.0,female,abdomen,ISIC_0026197.jpg
+HAM_0007612,ISIC_0025688,nv,follow_up,50.0,female,upper extremity,ISIC_0025688.jpg
+HAM_0002986,ISIC_0028706,nv,histo,70.0,female,foot,ISIC_0028706.jpg
+HAM_0004355,ISIC_0030934,nv,follow_up,40.0,female,trunk,ISIC_0030934.jpg
+HAM_0000012,ISIC_0030085,nv,histo,85.0,male,back,ISIC_0030085.jpg
+HAM_0000187,ISIC_0026260,nv,histo,55.0,male,back,ISIC_0026260.jpg
+HAM_0006371,ISIC_0033626,df,consensus,35.0,female,lower extremity,ISIC_0033626.jpg
+HAM_0001197,ISIC_0031420,nv,follow_up,30.0,female,upper extremity,ISIC_0031420.jpg
+HAM_0002675,ISIC_0029641,nv,histo,30.0,female,upper extremity,ISIC_0029641.jpg
+HAM_0002513,ISIC_0027088,nv,follow_up,35.0,male,foot,ISIC_0027088.jpg
+HAM_0002790,ISIC_0026721,nv,follow_up,50.0,female,trunk,ISIC_0026721.jpg
+HAM_0004196,ISIC_0033421,nv,consensus,40.0,female,unknown,ISIC_0033421.jpg
+HAM_0006094,ISIC_0032218,nv,histo,40.0,female,genital,ISIC_0032218.jpg
+HAM_0003958,ISIC_0029554,nv,histo,40.0,male,chest,ISIC_0029554.jpg
+HAM_0007478,ISIC_0033040,nv,consensus,30.0,male,back,ISIC_0033040.jpg
+HAM_0000602,ISIC_0026719,nv,follow_up,35.0,male,lower extremity,ISIC_0026719.jpg
+HAM_0004747,ISIC_0031435,nv,histo,55.0,female,unknown,ISIC_0031435.jpg
+HAM_0001566,ISIC_0024747,vasc,consensus,70.0,female,face,ISIC_0024747.jpg
+HAM_0005365,ISIC_0025253,nv,consensus,0.0,male,chest,ISIC_0025253.jpg
+HAM_0005011,ISIC_0026393,vasc,consensus,80.0,male,trunk,ISIC_0026393.jpg
+HAM_0005091,ISIC_0027345,nv,consensus,50.0,female,chest,ISIC_0027345.jpg
+HAM_0003310,ISIC_0032952,nv,histo,60.0,male,abdomen,ISIC_0032952.jpg
+HAM_0004172,ISIC_0034171,nv,histo,45.0,male,back,ISIC_0034171.jpg
+HAM_0001142,ISIC_0029667,nv,histo,50.0,male,foot,ISIC_0029667.jpg
+HAM_0005459,ISIC_0029268,akiec,histo,85.0,male,upper extremity,ISIC_0029268.jpg
+HAM_0001344,ISIC_0033055,mel,histo,45.0,male,back,ISIC_0033055.jpg
+HAM_0004884,ISIC_0025937,bkl,histo,75.0,male,upper extremity,ISIC_0025937.jpg
+HAM_0002326,ISIC_0027346,nv,histo,55.0,male,back,ISIC_0027346.jpg
+HAM_0001860,ISIC_0027665,vasc,consensus,50.0,male,abdomen,ISIC_0027665.jpg
+HAM_0002614,ISIC_0027637,nv,follow_up,75.0,male,trunk,ISIC_0027637.jpg
+HAM_0006197,ISIC_0032334,nv,histo,40.0,male,back,ISIC_0032334.jpg
+HAM_0003345,ISIC_0024834,nv,histo,70.0,male,chest,ISIC_0024834.jpg
+HAM_0001056,ISIC_0025329,nv,follow_up,25.0,male,trunk,ISIC_0025329.jpg
+HAM_0005908,ISIC_0029150,nv,follow_up,50.0,female,trunk,ISIC_0029150.jpg
+HAM_0003043,ISIC_0030915,bcc,histo,60.0,male,back,ISIC_0030915.jpg
+HAM_0001608,ISIC_0031980,bkl,histo,65.0,male,face,ISIC_0031980.jpg
+HAM_0001469,ISIC_0029289,bkl,histo,60.0,female,trunk,ISIC_0029289.jpg
+HAM_0005452,ISIC_0024722,nv,follow_up,65.0,female,upper extremity,ISIC_0024722.jpg
+HAM_0006467,ISIC_0027622,mel,histo,40.0,female,upper extremity,ISIC_0027622.jpg
+HAM_0007451,ISIC_0032527,nv,histo,45.0,male,lower extremity,ISIC_0032527.jpg
+HAM_0000284,ISIC_0025225,nv,histo,50.0,female,lower extremity,ISIC_0025225.jpg
+HAM_0001278,ISIC_0024527,nv,follow_up,50.0,male,trunk,ISIC_0024527.jpg
+HAM_0002574,ISIC_0033157,nv,histo,55.0,male,chest,ISIC_0033157.jpg
+HAM_0006553,ISIC_0026942,nv,consensus,20.0,female,face,ISIC_0026942.jpg
+HAM_0000641,ISIC_0027477,nv,follow_up,60.0,male,lower extremity,ISIC_0027477.jpg
+HAM_0005721,ISIC_0024550,bcc,histo,75.0,male,lower extremity,ISIC_0024550.jpg
+HAM_0000295,ISIC_0028590,nv,follow_up,65.0,male,back,ISIC_0028590.jpg
+HAM_0007348,ISIC_0032625,nv,histo,50.0,female,lower extremity,ISIC_0032625.jpg
+HAM_0007533,ISIC_0033757,nv,histo,10.0,female,lower extremity,ISIC_0033757.jpg
+HAM_0003708,ISIC_0027232,nv,follow_up,75.0,female,lower extremity,ISIC_0027232.jpg
+HAM_0003170,ISIC_0029631,nv,follow_up,50.0,male,trunk,ISIC_0029631.jpg
+HAM_0003844,ISIC_0027169,nv,follow_up,50.0,male,back,ISIC_0027169.jpg
+HAM_0000192,ISIC_0025595,nv,follow_up,45.0,female,upper extremity,ISIC_0025595.jpg
+HAM_0002581,ISIC_0026544,nv,histo,40.0,male,back,ISIC_0026544.jpg
+HAM_0001783,ISIC_0029256,nv,follow_up,50.0,male,abdomen,ISIC_0029256.jpg
+HAM_0003884,ISIC_0033961,nv,histo,35.0,female,back,ISIC_0033961.jpg
+HAM_0002942,ISIC_0027911,nv,histo,50.0,male,lower extremity,ISIC_0027911.jpg
+HAM_0002090,ISIC_0032299,nv,follow_up,50.0,male,lower extremity,ISIC_0032299.jpg
+HAM_0000857,ISIC_0025229,nv,follow_up,30.0,female,trunk,ISIC_0025229.jpg
+HAM_0005869,ISIC_0029249,bkl,histo,75.0,female,chest,ISIC_0029249.jpg
+HAM_0001796,ISIC_0029473,mel,histo,70.0,male,abdomen,ISIC_0029473.jpg
+HAM_0003256,ISIC_0032269,mel,histo,60.0,male,back,ISIC_0032269.jpg
+HAM_0001828,ISIC_0030692,nv,follow_up,70.0,male,lower extremity,ISIC_0030692.jpg
+HAM_0002333,ISIC_0031405,nv,histo,45.0,male,trunk,ISIC_0031405.jpg
+HAM_0004526,ISIC_0032106,nv,follow_up,45.0,male,back,ISIC_0032106.jpg
+HAM_0006484,ISIC_0028527,nv,histo,55.0,female,upper extremity,ISIC_0028527.jpg
+HAM_0002317,ISIC_0027268,nv,follow_up,45.0,female,upper extremity,ISIC_0027268.jpg
+HAM_0003941,ISIC_0029745,bcc,histo,35.0,male,face,ISIC_0029745.jpg
+HAM_0006865,ISIC_0029842,nv,follow_up,55.0,female,lower extremity,ISIC_0029842.jpg
+HAM_0007032,ISIC_0034294,mel,histo,70.0,female,back,ISIC_0034294.jpg
+HAM_0002610,ISIC_0030606,vasc,consensus,0.0,female,abdomen,ISIC_0030606.jpg
+HAM_0004883,ISIC_0031851,bkl,histo,55.0,male,back,ISIC_0031851.jpg
+HAM_0007097,ISIC_0033230,vasc,histo,60.0,male,trunk,ISIC_0033230.jpg
+HAM_0006014,ISIC_0032737,nv,histo,10.0,female,chest,ISIC_0032737.jpg
+HAM_0000068,ISIC_0031160,nv,histo,35.0,female,upper extremity,ISIC_0031160.jpg
+HAM_0000995,ISIC_0027241,nv,follow_up,40.0,female,trunk,ISIC_0027241.jpg
+HAM_0001793,ISIC_0028520,mel,histo,75.0,male,back,ISIC_0028520.jpg
+HAM_0000160,ISIC_0027611,nv,follow_up,25.0,male,upper extremity,ISIC_0027611.jpg
+HAM_0006691,ISIC_0030797,nv,follow_up,55.0,male,lower extremity,ISIC_0030797.jpg
+HAM_0005871,ISIC_0032080,nv,follow_up,50.0,female,trunk,ISIC_0032080.jpg
+HAM_0001537,ISIC_0026467,vasc,consensus,55.0,male,lower extremity,ISIC_0026467.jpg
+HAM_0003583,ISIC_0026006,nv,histo,40.0,female,face,ISIC_0026006.jpg
+HAM_0005201,ISIC_0028855,nv,follow_up,40.0,male,lower extremity,ISIC_0028855.jpg
+HAM_0005840,ISIC_0032260,nv,histo,45.0,female,chest,ISIC_0032260.jpg
+HAM_0000174,ISIC_0032376,nv,histo,55.0,male,face,ISIC_0032376.jpg
+HAM_0006917,ISIC_0025861,nv,follow_up,30.0,male,upper extremity,ISIC_0025861.jpg
+HAM_0002162,ISIC_0030708,nv,follow_up,55.0,female,lower extremity,ISIC_0030708.jpg
+HAM_0005860,ISIC_0024641,nv,follow_up,45.0,male,lower extremity,ISIC_0024641.jpg
+HAM_0001237,ISIC_0029680,bcc,histo,70.0,male,lower extremity,ISIC_0029680.jpg
+HAM_0004335,ISIC_0025187,nv,follow_up,60.0,female,back,ISIC_0025187.jpg
+HAM_0007071,ISIC_0030449,nv,follow_up,35.0,female,trunk,ISIC_0030449.jpg
+HAM_0004188,ISIC_0032996,nv,consensus,40.0,female,unknown,ISIC_0032996.jpg
+HAM_0000836,ISIC_0030061,nv,histo,45.0,female,back,ISIC_0030061.jpg
+HAM_0006025,ISIC_0031285,nv,histo,70.0,female,foot,ISIC_0031285.jpg
+HAM_0000437,ISIC_0027731,nv,follow_up,55.0,female,abdomen,ISIC_0027731.jpg
+HAM_0005115,ISIC_0033008,nv,consensus,35.0,male,upper extremity,ISIC_0033008.jpg
+HAM_0000892,ISIC_0024594,nv,histo,40.0,male,trunk,ISIC_0024594.jpg
+HAM_0001884,ISIC_0025718,bcc,histo,70.0,male,back,ISIC_0025718.jpg
+HAM_0002448,ISIC_0033285,nv,histo,35.0,female,back,ISIC_0033285.jpg
+HAM_0004033,ISIC_0027452,akiec,histo,70.0,male,upper extremity,ISIC_0027452.jpg
+HAM_0005393,ISIC_0025506,nv,histo,35.0,female,lower extremity,ISIC_0025506.jpg
+HAM_0002400,ISIC_0024772,bkl,histo,70.0,male,lower extremity,ISIC_0024772.jpg
+HAM_0001223,ISIC_0030789,bkl,consensus,75.0,male,trunk,ISIC_0030789.jpg
+HAM_0002006,ISIC_0025360,nv,follow_up,50.0,male,back,ISIC_0025360.jpg
+HAM_0004036,ISIC_0027107,df,histo,55.0,male,upper extremity,ISIC_0027107.jpg
+HAM_0003851,ISIC_0031643,bcc,histo,70.0,male,back,ISIC_0031643.jpg
+HAM_0007090,ISIC_0029555,bkl,consensus,75.0,female,upper extremity,ISIC_0029555.jpg
+HAM_0004191,ISIC_0032562,nv,consensus,40.0,female,unknown,ISIC_0032562.jpg
+HAM_0007583,ISIC_0034205,mel,histo,55.0,female,upper extremity,ISIC_0034205.jpg
+HAM_0000711,ISIC_0029387,nv,follow_up,80.0,male,abdomen,ISIC_0029387.jpg
+HAM_0003163,ISIC_0029327,nv,follow_up,70.0,female,trunk,ISIC_0029327.jpg
+HAM_0003121,ISIC_0024347,nv,follow_up,25.0,female,upper extremity,ISIC_0024347.jpg
+HAM_0003334,ISIC_0030886,nv,follow_up,45.0,female,trunk,ISIC_0030886.jpg
+HAM_0005971,ISIC_0031258,bcc,histo,40.0,male,back,ISIC_0031258.jpg
+HAM_0000814,ISIC_0025751,mel,histo,65.0,male,back,ISIC_0025751.jpg
+HAM_0006045,ISIC_0029910,nv,follow_up,50.0,male,trunk,ISIC_0029910.jpg
+HAM_0006956,ISIC_0030547,nv,follow_up,35.0,female,lower extremity,ISIC_0030547.jpg
+HAM_0003484,ISIC_0028003,mel,histo,30.0,male,lower extremity,ISIC_0028003.jpg
+HAM_0003843,ISIC_0034036,mel,histo,35.0,male,abdomen,ISIC_0034036.jpg
+HAM_0000022,ISIC_0031377,mel,histo,65.0,male,back,ISIC_0031377.jpg
+HAM_0007385,ISIC_0025043,nv,histo,30.0,male,scalp,ISIC_0025043.jpg
+HAM_0002351,ISIC_0028788,nv,follow_up,65.0,male,trunk,ISIC_0028788.jpg
+HAM_0001632,ISIC_0029132,nv,follow_up,55.0,male,trunk,ISIC_0029132.jpg
+HAM_0000872,ISIC_0031171,bcc,histo,75.0,male,chest,ISIC_0031171.jpg
+HAM_0003357,ISIC_0032912,nv,consensus,45.0,female,unknown,ISIC_0032912.jpg
+HAM_0006086,ISIC_0025563,nv,histo,35.0,female,hand,ISIC_0025563.jpg
+HAM_0006541,ISIC_0025040,bkl,histo,35.0,female,lower extremity,ISIC_0025040.jpg
+HAM_0005283,ISIC_0030418,nv,follow_up,40.0,female,abdomen,ISIC_0030418.jpg
+HAM_0000916,ISIC_0032167,nv,follow_up,45.0,female,abdomen,ISIC_0032167.jpg
+HAM_0007063,ISIC_0031432,nv,follow_up,45.0,female,back,ISIC_0031432.jpg
+HAM_0004009,ISIC_0024856,nv,follow_up,75.0,male,lower extremity,ISIC_0024856.jpg
+HAM_0003455,ISIC_0027896,akiec,histo,75.0,male,hand,ISIC_0027896.jpg
+HAM_0005879,ISIC_0026084,nv,histo,80.0,male,lower extremity,ISIC_0026084.jpg
+HAM_0002914,ISIC_0026092,vasc,histo,75.0,male,upper extremity,ISIC_0026092.jpg
+HAM_0002814,ISIC_0028140,nv,follow_up,50.0,male,lower extremity,ISIC_0028140.jpg
+HAM_0000799,ISIC_0033226,mel,histo,65.0,male,upper extremity,ISIC_0033226.jpg
+HAM_0004032,ISIC_0032403,nv,follow_up,50.0,male,lower extremity,ISIC_0032403.jpg
+HAM_0006225,ISIC_0029075,nv,histo,45.0,female,abdomen,ISIC_0029075.jpg
+HAM_0000266,ISIC_0030209,nv,histo,45.0,female,lower extremity,ISIC_0030209.jpg
+HAM_0003288,ISIC_0033824,nv,histo,15.0,female,lower extremity,ISIC_0033824.jpg
+HAM_0000403,ISIC_0024874,nv,follow_up,45.0,female,back,ISIC_0024874.jpg
+HAM_0001195,ISIC_0031161,nv,follow_up,60.0,male,abdomen,ISIC_0031161.jpg
+HAM_0000605,ISIC_0030212,nv,follow_up,45.0,female,foot,ISIC_0030212.jpg
+HAM_0002299,ISIC_0025819,bkl,histo,75.0,female,face,ISIC_0025819.jpg
+HAM_0001309,ISIC_0033629,bkl,histo,60.0,female,lower extremity,ISIC_0033629.jpg
+HAM_0006106,ISIC_0032295,nv,follow_up,45.0,female,neck,ISIC_0032295.jpg
+HAM_0000753,ISIC_0031224,nv,follow_up,50.0,female,lower extremity,ISIC_0031224.jpg
+HAM_0005033,ISIC_0032224,nv,follow_up,45.0,female,trunk,ISIC_0032224.jpg
+HAM_0002133,ISIC_0027885,nv,follow_up,35.0,female,lower extremity,ISIC_0027885.jpg
+HAM_0004835,ISIC_0031809,nv,histo,60.0,female,lower extremity,ISIC_0031809.jpg
+HAM_0001534,ISIC_0024365,nv,follow_up,50.0,female,abdomen,ISIC_0024365.jpg
+HAM_0001886,ISIC_0028318,nv,follow_up,50.0,female,lower extremity,ISIC_0028318.jpg
+HAM_0006011,ISIC_0034150,mel,histo,85.0,male,back,ISIC_0034150.jpg
+HAM_0003419,ISIC_0026097,nv,histo,5.0,male,upper extremity,ISIC_0026097.jpg
+HAM_0005961,ISIC_0032859,nv,histo,40.0,female,back,ISIC_0032859.jpg
+HAM_0001595,ISIC_0032127,nv,follow_up,70.0,male,lower extremity,ISIC_0032127.jpg
+HAM_0006743,ISIC_0030055,nv,follow_up,30.0,male,lower extremity,ISIC_0030055.jpg
+HAM_0000481,ISIC_0028634,nv,follow_up,60.0,male,back,ISIC_0028634.jpg
+HAM_0005360,ISIC_0027264,nv,histo,50.0,female,upper extremity,ISIC_0027264.jpg
+HAM_0003504,ISIC_0028075,mel,histo,55.0,male,face,ISIC_0028075.jpg
+HAM_0007332,ISIC_0027780,bkl,histo,70.0,male,lower extremity,ISIC_0027780.jpg
+HAM_0003249,ISIC_0025114,nv,follow_up,35.0,male,back,ISIC_0025114.jpg
+HAM_0007527,ISIC_0032426,nv,follow_up,45.0,female,back,ISIC_0032426.jpg
+HAM_0007275,ISIC_0026705,nv,histo,20.0,female,lower extremity,ISIC_0026705.jpg
+HAM_0002984,ISIC_0024602,bkl,consensus,75.0,female,face,ISIC_0024602.jpg
+HAM_0004553,ISIC_0028673,nv,histo,45.0,female,lower extremity,ISIC_0028673.jpg
+HAM_0000823,ISIC_0032894,bcc,histo,75.0,female,face,ISIC_0032894.jpg
+HAM_0007556,ISIC_0028893,nv,follow_up,35.0,male,back,ISIC_0028893.jpg
+HAM_0002638,ISIC_0028096,nv,follow_up,70.0,male,trunk,ISIC_0028096.jpg
+HAM_0003097,ISIC_0034004,nv,histo,45.0,male,lower extremity,ISIC_0034004.jpg
+HAM_0002352,ISIC_0032319,nv,follow_up,60.0,female,back,ISIC_0032319.jpg
+HAM_0000044,ISIC_0025152,nv,histo,70.0,male,upper extremity,ISIC_0025152.jpg
+HAM_0002798,ISIC_0025323,nv,consensus,60.0,female,abdomen,ISIC_0025323.jpg
+HAM_0006694,ISIC_0029657,nv,follow_up,45.0,female,back,ISIC_0029657.jpg
+HAM_0007357,ISIC_0031265,nv,follow_up,40.0,female,trunk,ISIC_0031265.jpg
+HAM_0007576,ISIC_0027115,nv,follow_up,45.0,male,trunk,ISIC_0027115.jpg
+HAM_0000369,ISIC_0029400,nv,follow_up,55.0,female,upper extremity,ISIC_0029400.jpg
+HAM_0005258,ISIC_0033677,bkl,histo,60.0,female,lower extremity,ISIC_0033677.jpg
+HAM_0004091,ISIC_0033587,bkl,histo,75.0,male,back,ISIC_0033587.jpg
+HAM_0001718,ISIC_0026357,nv,follow_up,50.0,male,abdomen,ISIC_0026357.jpg
+HAM_0001874,ISIC_0024601,nv,follow_up,40.0,female,trunk,ISIC_0024601.jpg
+HAM_0001081,ISIC_0026278,nv,follow_up,50.0,male,trunk,ISIC_0026278.jpg
+HAM_0000391,ISIC_0031857,nv,histo,25.0,female,abdomen,ISIC_0031857.jpg
+HAM_0000005,ISIC_0029638,akiec,histo,75.0,female,lower extremity,ISIC_0029638.jpg
+HAM_0004816,ISIC_0031608,nv,follow_up,50.0,male,lower extremity,ISIC_0031608.jpg
+HAM_0007374,ISIC_0031583,nv,histo,30.0,male,back,ISIC_0031583.jpg
+HAM_0002754,ISIC_0025892,nv,histo,40.0,female,lower extremity,ISIC_0025892.jpg
+HAM_0003662,ISIC_0028757,nv,histo,75.0,female,back,ISIC_0028757.jpg
+HAM_0006808,ISIC_0027438,nv,follow_up,65.0,male,lower extremity,ISIC_0027438.jpg
+HAM_0002425,ISIC_0032682,nv,consensus,20.0,male,back,ISIC_0032682.jpg
+HAM_0003747,ISIC_0026582,nv,follow_up,50.0,male,trunk,ISIC_0026582.jpg
+HAM_0002807,ISIC_0025050,nv,follow_up,45.0,male,trunk,ISIC_0025050.jpg
+HAM_0006967,ISIC_0026295,nv,consensus,60.0,female,back,ISIC_0026295.jpg
