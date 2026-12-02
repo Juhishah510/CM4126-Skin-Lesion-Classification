@@ -4,6 +4,8 @@
 **Student ID:** 2617188  
 **Programme:** MSc Artificial Intelligence, Robert Gordon University  
 **Module:** CM4126 Computer Vision (Coursework)  
+**GitHub Repository:** [https://github.com/Juhishah510/CM4126-Skin-Lesion-Classification](https://github.com/Juhishah510/CM4126-Skin-Lesion-Classification)  
+**Dataset Source & Download Time:** HAM10000 obtained from [Harvard Dataverse](https://doi.org/10.7910/DVN/DBW86T) / [Zenodo Record 6553105](https://zenodo.org/record/6553105), downloaded on **13–15 November 2026** (images: `13 Nov 2026, 15:44`; metadata: `15 Nov 2026, 21:27`).  
 **Benchmark Paper:** *dos Santos, E. et al. (2026)*. "Bridging Research and Practice: A Systematic Evaluation of Generalist and Dermatology-Specific Models in Clinical Skin Lesion Classification", *MICCAI 2026*, LNCS 16895 ([Paper](https://papers.miccai.org/miccai-2026/0132-Paper5997.html) | `arXiv:2610.03193`).
 
 ---
@@ -56,6 +58,7 @@ Key components:
 │   └── processed/                                # Stratified train/val/test split CSVs
 ├── results/                                      # Exported charts, confusion matrices & Grad-CAM
 ├── requirements.txt                              # Python dependencies
+├── GITHUB_LINK.txt                               # Repository URL & dataset provenance
 ├── .gitignore                                    # Excludes raw images, venv, and large weights
 └── README.md
 ```

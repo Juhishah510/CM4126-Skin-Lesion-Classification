@@ -1,0 +1,10 @@
+GitHub Repository: https://github.com/Juhishah510/CM4126-Skin-Lesion-Classification
+Main Notebook: notebooks/CM4126_JUHI_SHAH.ipynb
+
+Student: Juhi Shah (2617188)
+Module: CM4126 Computer Vision (MSc Artificial Intelligence, Robert Gordon University)
+
+Dataset Provenance (Not Included in Submission):
+- Dataset: HAM10000 ("Human Against Machine with 10000 training images", Tschandl, Rosendahl & Kittler, 2018)
+- Source: Harvard Dataverse (https://doi.org/10.7910/DVN/DBW86T) / Zenodo Record 6553105 (https://zenodo.org/record/6553105)
+- Downloaded: 13-15 November 2026 (dermoscopic images: 13 November 2026, 15:44; metadata.csv: 15 November 2026, 21:27)
