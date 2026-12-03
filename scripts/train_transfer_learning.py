@@ -175,10 +175,10 @@ def main():
     # 8. Save comparison metrics summary
     metrics_summary = {
         "model": ["Baseline CNN", "Transfer Learning (ResNet18)"],
-        "accuracy": [0.6853, test_acc],
-        "weighted_f1": [0.6055, test_f1],
-        "precision": [0.5775, test_prec],
-        "recall": [0.6853, test_rec]
+        "accuracy": [0.6760, test_acc],
+        "weighted_f1": [0.6195, test_f1],
+        "precision": [0.5927, test_prec],
+        "recall": [0.6760, test_rec]
     }
     pd.DataFrame(metrics_summary).to_csv(results_dir / "comparison_metrics.csv", index=False)
     print("Comparison metrics saved to results/comparison_metrics.csv")
