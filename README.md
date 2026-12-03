@@ -16,22 +16,22 @@ This repository implements an end-to-end medical computer vision pipeline for **
 
 Key components:
 - **Main Deliverable Notebook:** [`notebooks/CM4126_JUHI_SHAH.ipynb`](notebooks/CM4126_JUHI_SHAH.ipynb) — fully executed (`[1]`–`[10]`), self-contained code, embedded visualizations, Grad-CAM maps, Harvard references, and Generative AI acknowledgement.
-- **Stratified 70 / 15 / 15 Split:** `7,009` train / `1,503` validation / `1,503` held-out test images (`data/processed/`), preserving class proportions across all partitions (`~67%` `nv`, `11.1%` `mel`).
+- **Leakage-safe Stratified 70 / 15 / 15 Split:** `7,054` train / `1,464` validation / `1,497` held-out test images (`data/processed/`). Splitting is performed by `lesion_id`, so images from the same lesion remain in one partition.
 - **Baseline CNN (`BaselineCNN`):** 3-block PyTorch CNN (`3 → 32 → 64 → 128`) with Batch Normalization and Adaptive Average Pooling (`94,599` parameters).
 - **Transfer Learning Models (`ResNet-18` & `ResNet-50`):** Two ImageNet-pretrained residual architectures trained with **inverse class-frequency weighted cross-entropy loss** to counter severe majority-class (`nv`) imbalance.
 - **Explainability:** Grad-CAM saliency maps (`results/gradcam_sample.png`) verifying attention on lesion pigmentation rather than background artifacts.
 
 ---
 
-## Held-Out Test Set Results (1,503 Images)
+## Held-Out Test Set Results (1,497 Images)
 
 | Model | Test Accuracy | Weighted Precision | Weighted Recall | Weighted F1-Score | Macro F1-Score |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Baseline CNN** (from scratch) | **68.53%** | 0.5775 | 0.6853 | 0.6055 | 0.1892 |
-| **ResNet-18** (Transfer Learning + Class Weights) | 63.94% | 0.7397 (+0.1622) | 0.6394 | 0.6759 (+0.0704) | 0.4568 |
-| **ResNet-50** (Transfer Learning + Class Weights) | 66.53% | **0.7474** (+0.1699) | 0.6653 | **0.6936** (+0.0881) | **0.4778** |
+| **Baseline CNN** (from scratch) | **67.60%** | 0.5927 | 0.6760 | 0.6195 | 0.2147 |
+| **ResNet-18** (Transfer Learning + Class Weights) | 57.92% | 0.7608 (+0.1682) | 0.5792 | 0.6249 (+0.0054) | 0.4172 |
+| **ResNet-50** (Transfer Learning + Class Weights) | **71.14%** | **0.7572** (+0.1645) | 0.7114 | **0.7289** (+0.1094) | **0.5240** |
 
-- Transfer learning with inverse-frequency class weighting raised **Weighted Precision by +16.99%** (`0.5775 → 0.7474`), **Weighted F1 by +8.81%** (`0.6055 → 0.6936`), and **Macro F1 from `0.1892` to `0.4778`** (`ResNet-50`), enabling detection of rare and malignant classes (`akiec`, `bcc`, `df`, `mel`, `vasc`) that the unweighted baseline missed (`0.0000` F1).
+- Transfer learning with inverse-frequency class weighting raised **ResNet-50 Weighted F1 by +10.94%** (`0.6195 → 0.7289`) and **Macro F1 from `0.2147` to `0.5240`**. ResNet-18 improved weighted precision but produced lower test accuracy, so accuracy alone is not used as the decisive comparison metric.
 
 ---
 
